@@ -293,7 +293,8 @@ footer .foot-legal .set{display:flex;gap:22px;flex-wrap:wrap} footer .foot-legal
 .manifesto .close{margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:20px;line-height:1.42;color:#fff;font-weight:500;letter-spacing:-.015em;max-width:46ch}
 
 /* Founder */
-.founder-card{display:flex;gap:var(--s4);align-items:flex-start}
+.founder-card{display:flex;gap:var(--s4);align-items:flex-start;margin-bottom:var(--s5)}
+.founder-card:last-child{margin-bottom:0}
 .founder-photo{flex:none}
 .founder-info{flex:1;min-width:0}
 @media(max-width:600px){.founder-card{flex-direction:column;align-items:center;text-align:center} .founder-info{align-items:center} .founder-l{justify-content:center}}
