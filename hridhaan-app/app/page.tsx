@@ -112,7 +112,7 @@ export default function Home() {
                   <li>Documents never leave your environment</li>
                   <li>You control when versions update; each assessment records which version ran</li>
                   <li>Air-gapped packages available where nothing outbound is permitted</li>
-                  <li>Runs on Azure or M365 infrastructure already in place</li>
+                  <li>Runs on Azure infrastructure already in place; other clouds on request</li>
                 </ul>
                 <p className="note-sm">Connector work and validation support are scoped and priced separately, agreed before work begins.</p>
               </div>

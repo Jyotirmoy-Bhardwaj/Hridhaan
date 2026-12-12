@@ -5,14 +5,43 @@ import CTA from "@/components/CTA";
 export const metadata: Metadata = {
   title: "Product",
   description:
-    "Eight rule packs on one engine: pharmacovigilance, clinical study reports, regulatory submissions, quality investigations, risk registers, literature monitoring, biosecurity screening, and export control.",
+    "NeuroHelix AI: eight rule packs on one engine — biosecurity screening, export control, pharmacovigilance, clinical study reports, regulatory submissions, quality investigations, risk registers, and literature monitoring.",
 };
 
 const products = [
-  // ── Tier 1: Highest demand ──
+  {
+    id: "dual-use",
+    idx: "RULE PACK 01",
+    title: "HelixGuard",
+    subtitle: "Weeks to flag one dual-use risk in a proposal",
+    intro: "Screens research proposals for biosecurity and dual-use risk — before and after funding is committed.",
+    items: [
+      "Reads proposals, protocols, and annexes in full — not just titles and abstracts",
+      "Assesses against US DURC, pandemic-potential criteria, EU dual-use regulation, and Australia Group lists",
+      "Any document naming a listed agent is always flagged for human review, regardless of model output",
+      "Flags each criterion touched with the passage that triggered it",
+      "Re-assesses each project when new reports arrive and records what changed, and why",
+      "Routes low-confidence items to human review with a drafted memo",
+    ],
+    outcome: "Coverage scales from a shortlist to the full portfolio. Every decision carries its own evidence — and risk is tracked over the life of the project, not only at approval.",
+  },
+  {
+    id: "export-control",
+    idx: "RULE PACK 02",
+    title: "HelixGate",
+    subtitle: "Control lists evolve faster than manual screening",
+    intro: "Screens technical content and intangible transfers against export control lists, recording which dated version applied.",
+    items: [
+      "Reads collaboration agreements, manuscripts, technical exchanges, and transfer packages",
+      "Assesses against EU 2021/821 Annex I and underlying regime lists",
+      "Records the list version in force at screening — defensible years later",
+      "Flags intangible transfer: the least-tooled, highest-volume part of the regulation",
+    ],
+    outcome: "Compliance screens technical content, not only catalogued goods — and can prove what was checked against.",
+  },
   {
     id: "pharmacovigilance",
-    idx: "RULE PACK 01",
+    idx: "RULE PACK 03",
     title: "HelixSignal",
     subtitle: "90-day bottleneck in adverse event case processing",
     intro: "Triages adverse event cases and drafts the narrative inside a validated environment with change control.",
@@ -26,7 +55,7 @@ const products = [
   },
   {
     id: "csr",
-    idx: "RULE PACK 02",
+    idx: "RULE PACK 04",
     title: "HelixStudy",
     subtitle: "500-page reports reviewed by exhausted statisticians",
     intro: "Reviews clinical study reports against ICH E3 and the protocol, flagging inconsistencies before the agency does.",
@@ -40,7 +69,7 @@ const products = [
   },
   {
     id: "submission",
-    idx: "RULE PACK 03",
+    idx: "RULE PACK 05",
     title: "HelixProof",
     subtitle: "One contradiction buried across thousands of pages",
     intro: "Checks a regulatory submission for internal contradictions across modules before it reaches the agency.",
@@ -52,10 +81,9 @@ const products = [
     ],
     outcome: "Contradictions caught before filing cost days to fix, not months in a deficiency cycle.",
   },
-  // ── Tier 2: Strong demand ──
   {
     id: "capa",
-    idx: "RULE PACK 04",
+    idx: "RULE PACK 06",
     title: "HelixTrace",
     subtitle: "Evidence assembly takes longer than the investigation",
     intro: "Assembles the evidence base for a quality investigation — on top of your existing QMS, not in place of it.",
@@ -69,7 +97,7 @@ const products = [
   },
   {
     id: "risk-register",
-    idx: "RULE PACK 05",
+    idx: "RULE PACK 07",
     title: "HelixRisk",
     subtitle: "Risk registers live in spreadsheets and fall out of date",
     intro: "Keeps your quality risk register scored against ICH Q9, linking each risk to the controls that mitigate it.",
@@ -83,7 +111,7 @@ const products = [
   },
   {
     id: "literature",
-    idx: "RULE PACK 06",
+    idx: "RULE PACK 08",
     title: "HelixWatch",
     subtitle: "New publications outpace human review capacity",
     intro: "Screens medical literature continuously for safety signals relevant to your marketed products.",
@@ -95,35 +123,6 @@ const products = [
     ],
     outcome: "Literature monitoring becomes a continuous process with full traceability, not a periodic project.",
   },
-  // ── Specialist packs ──
-  {
-    id: "dual-use",
-    idx: "RULE PACK 07",
-    title: "HelixGuard",
-    subtitle: "Weeks to flag one dual-use risk in a proposal",
-    intro: "Screens research proposals for biosecurity and dual-use risk before funding is committed.",
-    items: [
-      "Reads proposals, protocols, and annexes in full — not just titles and abstracts",
-      "Assesses against US DURC, pandemic-potential criteria, EU dual-use regulation, and Australia Group lists",
-      "Flags each criterion touched with the passage that triggered it",
-      "Routes low-confidence items to human review with a drafted memo",
-    ],
-    outcome: "Coverage scales from a shortlist to the full portfolio. Every decision carries its own evidence.",
-  },
-  {
-    id: "export-control",
-    idx: "RULE PACK 08",
-    title: "HelixGate",
-    subtitle: "Control lists evolve faster than manual screening",
-    intro: "Screens technical content and intangible transfers against export control lists, recording which dated version applied.",
-    items: [
-      "Reads collaboration agreements, manuscripts, technical exchanges, and transfer packages",
-      "Assesses against EU 2021/821 Annex I and underlying regime lists",
-      "Records the list version in force at screening — defensible years later",
-      "Flags intangible transfer: the least-tooled, highest-volume part of the regulation",
-    ],
-    outcome: "Compliance screens technical content, not only catalogued goods — and can prove what was checked against.",
-  },
 ];
 
 export default function Product() {
@@ -131,12 +130,12 @@ export default function Product() {
     <>
       <header className="page-head">
         <div className="wrap">
-          <ScrollReveal><div className="eyebrow">Product</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>AI infrastructure for regulated life sciences</h1></ScrollReveal>
+          <ScrollReveal><div className="eyebrow">NeuroHelix AI</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>Agentic AI infrastructure for regulated life sciences</h1></ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede">
-              Agentic AI deployed inside your cloud tenancy &mdash; private endpoints,
-              audit trail, change control, GxP-ready. Use cases run on top.
+              Deployed inside your Azure tenancy &mdash; private endpoints,
+              audit trail, full traceability. Use cases run on top as rule packs.
             </p>
           </ScrollReveal>
         </div>
@@ -157,7 +156,7 @@ export default function Product() {
             <ScrollReveal>
               <div className="card">
                 <h3>Your cloud</h3>
-                <p>Runs inside your Azure, AWS or GCP tenancy. No data leaves your network. Private endpoints, network isolation.</p>
+                <p>Runs inside your Azure tenancy. No data leaves your network. Private endpoints, network isolation. Other clouds on request.</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.08}>
@@ -168,8 +167,8 @@ export default function Product() {
             </ScrollReveal>
             <ScrollReveal delay={0.16}>
               <div className="card">
-                <h3>GxP-ready</h3>
-                <p>Full audit trail, e-signature, change control, and generated validation documentation. Built for 21 CFR Part 11, Annex 11, and EU GMP.</p>
+                <h3>Audit trail</h3>
+                <p>Every assessment records the document hash, rulebook version, findings, and reviewer decision. Immutable and re-runnable.</p>
               </div>
             </ScrollReveal>
           </div>
@@ -180,18 +179,12 @@ export default function Product() {
       <section style={{ background: "var(--dark-2)", padding: "var(--s4) 0 var(--s2)" }}>
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Rule packs</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Use cases running on the platform</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Eight use cases on the same engine</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <p className="lede">
-              Each rule pack is a configured use case on the same engine &mdash; built with you,
+              Each rule pack is a configured use case &mdash; built with you,
               inside your environment, on your documents.
             </p>
-          </ScrollReveal>
-          <ScrollReveal delay={0.14}>
-            <div className="status-note">
-              <b>Status.</b> Rule packs 07 and 08 are live. Packs 01&ndash;06
-              are in development &mdash; described as designed, not yet delivered.
-            </div>
           </ScrollReveal>
         </div>
       </section>
@@ -206,20 +199,8 @@ export default function Product() {
             <ScrollReveal delay={0.08}><p className="uc-subtitle">{p.subtitle}</p></ScrollReveal>
             <ScrollReveal delay={0.1}><p className="intro">{p.intro}</p></ScrollReveal>
 
-            <ScrollReveal delay={0.14}>
-              <div className="video-placeholder">
-                <div className="video-inner">
-                  <svg className="play-icon" viewBox="0 0 48 48" aria-hidden="true">
-                    <circle cx="24" cy="24" r="23" fill="rgba(19,80,244,0.08)" stroke="var(--blue)" strokeWidth="2" />
-                    <path d="M19 15l14 9-14 9z" fill="var(--blue)" />
-                  </svg>
-                  <span className="video-label">Video coming soon</span>
-                </div>
-              </div>
-            </ScrollReveal>
-
             <div className="uc-cols">
-              <ScrollReveal delay={0.18}>
+              <ScrollReveal delay={0.14}>
                 <div>
                   <h4>What it does</h4>
                   <ul>
@@ -227,7 +208,7 @@ export default function Product() {
                   </ul>
                 </div>
               </ScrollReveal>
-              <ScrollReveal delay={0.24}>
+              <ScrollReveal delay={0.2}>
                 <div className="uc-side">
                   <div className="box">
                     <h4>Outcome</h4>
@@ -241,8 +222,8 @@ export default function Product() {
       ))}
 
       <CTA
-        title="Live in four weeks, on your own documents"
-        description="Deployed inside your environment. Baseline measured, success criteria agreed in writing — before work begins."
+        title="See it run on your own documents"
+        description="Deployed inside your Azure tenancy. Baseline measured, success criteria agreed in writing — before work begins."
       />
     </>
   );

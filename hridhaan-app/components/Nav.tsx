@@ -4,12 +4,12 @@ import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 
 const rulePackLinks = [
-  { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "Adverse event processing bottlenecks" },
+  { href: "/product#dual-use", icon: "shield", title: "HelixGuard", desc: "Biosecurity and dual-use screening" },
+  { href: "/product#export-control", icon: "export", title: "HelixGate", desc: "Export control list screening" },
+  { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "Adverse event case processing" },
   { href: "/product#csr", icon: "docs", title: "HelixStudy", desc: "Clinical study report review" },
   { href: "/product#submission", icon: "clip", title: "HelixProof", desc: "Submission contradiction detection" },
   { href: "/product#capa", icon: "clip", title: "HelixTrace", desc: "Investigation evidence assembly" },
-  { href: "/product#risk-register", icon: "shield", title: "HelixRisk", desc: "Risk register maintenance" },
-  { href: "/product#literature", icon: "export", title: "HelixWatch", desc: "Literature safety monitoring" },
 ];
 
 function MenuIcon({ icon }: { icon: string }) {
@@ -67,7 +67,7 @@ export default function Nav() {
                   <span className="mi-t"><b>{rp.title}</b><span>{rp.desc}</span></span>
                 </Link>
               ))}
-              <Link className="mi all" href="/product" onClick={() => setMenuOpen(false)}>Explore all rule packs &rarr;</Link>
+              <Link className="mi all" href="/product" onClick={() => setMenuOpen(false)}>All 8 rule packs &rarr;</Link>
             </div>
           </div>
           <Link href="/how-it-works">How it works</Link>

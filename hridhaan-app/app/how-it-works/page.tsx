@@ -9,7 +9,7 @@ const steps: { num: string; title: string; line: string; detail: string; icon: R
     num: "01",
     title: "Deploy",
     line: "Your cloud. Your rules.",
-    detail: "Azure, AWS, or GCP — private endpoints, zero data egress.",
+    detail: "Azure tenancy — private endpoints, zero data egress. Other clouds on request.",
     icon: (
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="8" y="22" width="32" height="18" rx="3" />
