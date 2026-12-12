@@ -296,6 +296,7 @@ footer .foot-legal .set{display:flex;gap:22px;flex-wrap:wrap} footer .foot-legal
 .founder-card{display:flex;gap:var(--s4);align-items:flex-start;margin-bottom:var(--s5)}
 .founder-card:last-child{margin-bottom:0}
 .founder-photo{flex:none}
+.founder-initials{width:180px;height:180px;border-radius:50%;background:var(--dark-2);display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:600;color:var(--blue);letter-spacing:-.02em}
 .founder-info{flex:1;min-width:0}
 @media(max-width:600px){.founder-card{flex-direction:column;align-items:center;text-align:center} .founder-info{align-items:center} .founder-l{justify-content:center}}
 .founder-l{display:flex;flex-wrap:wrap;gap:var(--s3);margin:0 0 var(--s2)} .founder-l a{display:inline-flex;align-items:center;gap:5px;font-size:var(--t-sm);font-weight:500;color:var(--accent-br)}

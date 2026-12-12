@@ -25,25 +25,6 @@ export default function About() {
 
           <ScrollReveal delay={0.06}>
             <div className="founder-card">
-              <div className="founder-info">
-                <h3>Jyotirmoy Bhardwaj, PhD</h3>
-                <span className="founder-l">
-                  <a href="https://www.linkedin.com/in/jyotirmoy-bhardwaj/" target="_blank" rel="noopener noreferrer">
-                    LinkedIn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3" /><path d="M4.4 3H9v4.6" /></svg>
-                  </a>
-                </span>
-                <p>
-                  PhD in Artificial Intelligence from the University of Agder, with research
-                  on multi-sensor spatio-temporal systems. Agentic AI architect with five production
-                  use cases delivered across life sciences, energy, and utilities.
-                  He builds the infrastructure every NeuroHelix AI rule pack runs on.
-                </p>
-              </div>
-            </div>
-          </ScrollReveal>
-
-          <ScrollReveal delay={0.12}>
-            <div className="founder-card">
               <div className="founder-photo">
                 <Image src="/assets/pooja.png" alt="Pooja Joshi" width={180} height={180} style={{ borderRadius: "50%", objectFit: "cover" }} />
               </div>
@@ -58,10 +39,33 @@ export default function About() {
                   </a>
                 </span>
                 <p>
-                  PhD in Economics from Inland Norway University of Applied Sciences.
-                  In her postdoctoral work she taught predictive analytics and machine learning,
-                  and published deep learning research in IEEE Access.
+                  PhD in Economics. Postdoctoral researcher at Inland Norway University
+                  of Applied Sciences, where she taught predictive analytics, machine learning,
+                  and deep learning. Previously a business analyst in IT consulting, enabling
+                  digital transformation across organisations in diverse verticals.
                   She owns the evaluation sets every NeuroHelix AI rule pack is scored against.
+                </p>
+              </div>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal delay={0.12}>
+            <div className="founder-card">
+              <div className="founder-photo">
+                <div className="founder-initials">D</div>
+              </div>
+              <div className="founder-info">
+                <h3>Dhananjay, PhD</h3>
+                <span className="founder-l">
+                  <a href="https://www.linkedin.com/in/jyotirmoy-bhardwaj/" target="_blank" rel="noopener noreferrer">
+                    LinkedIn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3" /><path d="M4.4 3H9v4.6" /></svg>
+                  </a>
+                </span>
+                <p>
+                  PhD in Artificial Intelligence from the University of Agder.
+                  Previously agentic AI architect at a Fortune 500 company, delivering use cases
+                  across life sciences, energy, and utilities for clients in diverse verticals.
+                  He builds the infrastructure every NeuroHelix AI rule pack runs on.
                 </p>
               </div>
             </div>
