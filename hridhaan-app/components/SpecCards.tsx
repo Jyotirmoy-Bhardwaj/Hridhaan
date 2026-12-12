@@ -47,8 +47,14 @@ export default function SpecCards() {
             <ScrollReveal key={s.label} delay={i * 0.08}>
               <div className="spec-card">
                 <div className="spec-val" style={{ color: s.color }}>
-                  {inView ? <AnimatedCounter target={s.value} /> : 0}
-                  {s.suffix}
+                  {inView ? (
+                    <>
+                      <AnimatedCounter target={s.value} />
+                      {s.suffix}
+                    </>
+                  ) : (
+                    " "
+                  )}
                 </div>
                 <div className="spec-label">{s.label}</div>
                 <p className="spec-desc">{s.desc}</p>
