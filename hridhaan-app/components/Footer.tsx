@@ -5,7 +5,7 @@ export default function Footer() {
     <footer>
       <div className="wrap">
         <div className="foot-top">
-          <span className="brand">NeuroHelix AI <span className="dot">by Hridhaan.ai</span></span>
+          <span className="brand">Hridhaan.ai</span>
           <div className="foot-cta">
             <a className="btn" href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a>
             <Link className="btn ghost" href="/product">Product</Link>

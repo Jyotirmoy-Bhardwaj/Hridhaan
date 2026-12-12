@@ -5,8 +5,8 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: {
-    default: "NeuroHelix AI by Hridhaan.ai — Agentic AI infrastructure for regulated life sciences",
-    template: "%s — NeuroHelix AI by Hridhaan.ai",
+    default: "Hridhaan.ai — Agentic AI infrastructure for regulated life sciences",
+    template: "%s — Hridhaan.ai",
   },
   description:
     "NeuroHelix AI is agentic AI infrastructure for regulated life sciences. Deployed inside your cloud, it reads every document, maps it against a dated rulebook, and returns findings that cite their own evidence — with a full audit trail and generated validation documentation.",
