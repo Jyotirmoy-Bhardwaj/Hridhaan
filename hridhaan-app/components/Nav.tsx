@@ -4,12 +4,12 @@ import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 
 const rulePackLinks = [
-  { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "90-day bottleneck in adverse event case processing" },
-  { href: "/product#csr", icon: "docs", title: "HelixStudy", desc: "500-page reports reviewed by exhausted statisticians" },
-  { href: "/product#submission", icon: "clip", title: "HelixProof", desc: "One contradiction buried across thousands of pages" },
-  { href: "/product#capa", icon: "clip", title: "HelixTrace", desc: "Evidence assembly takes longer than the investigation" },
-  { href: "/product#risk-register", icon: "shield", title: "HelixRisk", desc: "Risk registers live in spreadsheets and fall out of date" },
-  { href: "/product#literature", icon: "export", title: "HelixWatch", desc: "New publications outpace human review capacity" },
+  { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "Adverse event processing bottlenecks" },
+  { href: "/product#csr", icon: "docs", title: "HelixStudy", desc: "Clinical study report review" },
+  { href: "/product#submission", icon: "clip", title: "HelixProof", desc: "Submission contradiction detection" },
+  { href: "/product#capa", icon: "clip", title: "HelixTrace", desc: "Investigation evidence assembly" },
+  { href: "/product#risk-register", icon: "shield", title: "HelixRisk", desc: "Risk register maintenance" },
+  { href: "/product#literature", icon: "export", title: "HelixWatch", desc: "Literature safety monitoring" },
 ];
 
 function MenuIcon({ icon }: { icon: string }) {
@@ -67,7 +67,7 @@ export default function Nav() {
                   <span className="mi-t"><b>{rp.title}</b><span>{rp.desc}</span></span>
                 </Link>
               ))}
-              <Link className="mi all" href="/product" onClick={() => setMenuOpen(false)}>All products &rarr;</Link>
+              <Link className="mi all" href="/product" onClick={() => setMenuOpen(false)}>Explore all rule packs &rarr;</Link>
             </div>
           </div>
           <Link href="/how-it-works">How it works</Link>
