@@ -368,6 +368,40 @@ footer .foot-legal .set{display:flex;gap:22px;flex-wrap:wrap} footer .foot-legal
   .flow-outcomes{grid-template-columns:repeat(2,1fr)}
 }
 
+/* How it works — side-by-side comparison */
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);align-items:start}
+.compare-col{border-radius:var(--r);padding:var(--s4);border:2px solid var(--rule);background:var(--paper)}
+.compare-after{border-color:var(--blue);background:var(--blue-lt)}
+.compare-label{font-family:var(--mono);font-size:var(--t-xs);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-4);margin-bottom:var(--s3)}
+.compare-label-ai{color:var(--blue)}
+.compare-steps{display:flex;flex-direction:column;align-items:center;gap:0}
+.compare-step{display:flex;flex-direction:column;align-items:center;text-align:center}
+.compare-icon{font-size:28px;margin-bottom:4px}
+.compare-text{font-size:var(--t-sm);font-weight:500;color:var(--ink);line-height:1.4}
+.compare-step-ai .compare-text{color:var(--blue-dk)}
+.compare-arrow{width:20px;height:20px;color:var(--rule-2);margin:6px 0}
+.compare-step-ai .compare-arrow{color:var(--blue-br)}
+.compare-verdict{margin-top:var(--s3);padding:var(--s2) var(--s3);border-radius:var(--r-sm);text-align:center}
+.compare-verdict-slow{background:var(--dark-2)}
+.compare-verdict-fast{background:rgba(19,80,244,.1)}
+.compare-verdict-label{display:block;font-size:var(--t-base);font-weight:700;color:var(--ink);margin-bottom:4px}
+.compare-verdict-sub{display:block;font-size:var(--t-xs);color:var(--ink-4);line-height:1.5}
+.compare-verdict-fast .compare-verdict-label{color:var(--blue)}
+.compare-verdict-fast .compare-verdict-sub{color:var(--blue-dk)}
+@media(max-width:768px){
+  .compare-grid{grid-template-columns:1fr;gap:var(--s3)}
+  .compare-col{padding:var(--s3)}
+}
+
+/* How it works — pipeline cards */
+.pipeline-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin:var(--s3) 0 0}
+.pipeline-card{background:var(--paper);border-radius:var(--r);padding:var(--s3);border:1px solid var(--rule);height:100%}
+.pipeline-num{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.12em;color:var(--blue);font-weight:600}
+.pipeline-title{font-size:var(--t-md);margin:8px 0 4px;color:var(--ink)}
+.pipeline-line{font-size:var(--t-sm);font-weight:600;color:var(--ink-2);margin:0 0 8px}
+.pipeline-detail{font-size:var(--t-sm);color:var(--ink-3);margin:0;line-height:1.6}
+@media(max-width:768px){.pipeline-grid{grid-template-columns:1fr}}
+
 /* How it works — vertical timeline (dedicated page) */
 .hiw-vert{position:relative;padding-left:48px}
 .hiw-vert::before{content:"";position:absolute;left:13px;top:0;bottom:0;width:2px;background:var(--rule)}

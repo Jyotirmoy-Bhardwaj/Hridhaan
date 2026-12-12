@@ -1,128 +1,153 @@
 "use client";
 
-import { useState } from "react";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import CTA from "@/components/CTA";
 
-const steps: { num: string; title: string; line: string; detail: string; icon: React.ReactNode }[] = [
+const manualSteps = [
+  { icon: "\u{1F4C4}", label: "Document arrives" },
+  { icon: "\u{1F9D1}‍\u{1F4BB}", label: "Expert reads manually" },
+  { icon: "\u{270D}️", label: "Writes judgment" },
+  { icon: "\u{1F4E4}", label: "Report filed" },
+];
+
+const aiSteps = [
+  { icon: "\u{1F4C4}", label: "Document arrives" },
+  { icon: "\u{1F916}", label: "Agent reads every page" },
+  { icon: "⚠️", label: "Risks identified & cited" },
+  { icon: "\u{1F9D1}‍⚖️", label: "Escalated to reviewer" },
+  { icon: "\u{1F5C4}️", label: "Data layer: audit trail" },
+  { icon: "✅", label: "Compliance check" },
+  { icon: "\u{1F512}", label: "GDPR & data governance" },
+];
+
+const pipelineSteps = [
   {
     num: "01",
     title: "Deploy",
     line: "Your cloud. Your rules.",
     detail: "Azure tenancy — private endpoints, zero data egress. Other clouds on request.",
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <rect x="8" y="22" width="32" height="18" rx="3" />
-        <path d="M16 22V14a8 8 0 0 1 16 0v8" />
-        <circle cx="24" cy="32" r="3" />
-      </svg>
-    ),
   },
   {
     num: "02",
-    title: "Connect",
-    line: "Plugs into your systems.",
-    detail: "Safety databases, QMS, eCTD archives, literature feeds.",
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <circle cx="12" cy="24" r="5" />
-        <circle cx="36" cy="12" r="5" />
-        <circle cx="36" cy="36" r="5" />
-        <path d="M17 22l14-8M17 26l14 8" />
-      </svg>
-    ),
+    title: "Ingest",
+    line: "Every page. Every table.",
+    detail: "Full documents, not summaries. Thousands of pages in minutes.",
   },
   {
     num: "03",
-    title: "Read",
-    line: "Every page. Every table.",
-    detail: "Full documents, not summaries. Thousands of pages in minutes.",
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M6 8h14a4 4 0 0 1 4 4v28a3 3 0 0 0-3-3H6z" />
-        <path d="M42 8H28a4 4 0 0 0-4 4v28a3 3 0 0 1 3-3h15z" />
-      </svg>
-    ),
+    title: "Assess",
+    line: "Agent identifies risk.",
+    detail: "Each finding cites the rule version and the passage that triggered it. Listed agents are always flagged, regardless of model output.",
   },
   {
     num: "04",
-    title: "Assess",
-    line: "Mapped to dated rules.",
-    detail: "Every finding cites the rule version and the passage that triggered it.",
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M12 24l8 8 16-16" />
-        <circle cx="24" cy="24" r="20" />
-      </svg>
-    ),
+    title: "Escalate",
+    line: "Human stays in the loop.",
+    detail: "Uncertainty routes to a named reviewer. The system never clears what it cannot assess.",
   },
   {
     num: "05",
-    title: "Report",
-    line: "Audit trail included.",
-    detail: "Findings routed to named reviewers. E-signature, change control, validation documentation.",
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M14 6h20v36H14z" />
-        <path d="M20 16h8M20 22h8M20 28h5" />
-        <path d="M34 30l-6 6-3-3" />
-      </svg>
-    ),
+    title: "Record",
+    line: "Immutable audit trail.",
+    detail: "Every decision, every version, every change — stored for the life of the project. E-signature and change control included.",
+  },
+  {
+    num: "06",
+    title: "Comply",
+    line: "Regulation built in.",
+    detail: "21 CFR Part 11, Annex 11, GDPR. Data residency enforced. No data leaves your tenancy.",
   },
 ];
 
 export default function HowItWorks() {
-  const [active, setActive] = useState(0);
-
   return (
     <>
       <header className="page-head">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">How it works</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>Five steps. One pipeline.</h1></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>From manual review to agentic pipeline</h1></ScrollReveal>
+          <ScrollReveal delay={0.1}><p className="lede" style={{ maxWidth: "58ch" }}>The same assessment, done differently.</p></ScrollReveal>
         </div>
       </header>
 
+      {/* ── Side-by-side comparison ─────────────────────────────── */}
       <section className="plain">
         <div className="wrap">
-          {/* Interactive flow */}
-          <div className="flow-track">
-            {steps.map((s, i) => (
-              <ScrollReveal key={s.num} delay={i * 0.08}>
-                <button
-                  className={`flow-card${active === i ? " active" : ""}`}
-                  onClick={() => setActive(i)}
-                  onMouseEnter={() => setActive(i)}
-                >
-                  <div className="flow-icon">{s.icon}</div>
-                  <span className="flow-num">{s.num}</span>
-                  <h3>{s.title}</h3>
-                  <p className="flow-line">{s.line}</p>
-                </button>
-              </ScrollReveal>
-            ))}
-          </div>
+          <div className="compare-grid">
+            {/* Before column */}
+            <ScrollReveal>
+              <div className="compare-col compare-before">
+                <div className="compare-label">Today</div>
+                <div className="compare-steps">
+                  {manualSteps.map((s, i) => (
+                    <div key={i} className="compare-step">
+                      <span className="compare-icon">{s.icon}</span>
+                      <span className="compare-text">{s.label}</span>
+                      {i < manualSteps.length - 1 && (
+                        <svg className="compare-arrow" viewBox="0 0 24 24" fill="none">
+                          <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                      )}
+                    </div>
+                  ))}
+                  <div className="compare-verdict compare-verdict-slow">
+                    <span className="compare-verdict-label">Weeks per document</span>
+                    <span className="compare-verdict-sub">One reviewer, one perspective, no audit trail</span>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
 
-          {/* Connector arrows */}
-          <div className="flow-arrows">
-            {[0, 1, 2, 3].map((i) => (
-              <svg key={i} className="flow-arrow" viewBox="0 0 24 12" fill="none">
-                <path d="M0 6h20M16 1l5 5-5 5" stroke="var(--rule-2)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            ))}
-          </div>
-
-          {/* Detail panel */}
-          <div className="flow-detail" key={active}>
-            <span className="flow-detail-num">{steps[active].num}</span>
-            <h2>{steps[active].title}</h2>
-            <p>{steps[active].detail}</p>
+            {/* After column */}
+            <ScrollReveal delay={0.12}>
+              <div className="compare-col compare-after">
+                <div className="compare-label compare-label-ai">With NeuroHelix AI</div>
+                <div className="compare-steps">
+                  {aiSteps.map((s, i) => (
+                    <div key={i} className="compare-step compare-step-ai">
+                      <span className="compare-icon">{s.icon}</span>
+                      <span className="compare-text">{s.label}</span>
+                      {i < aiSteps.length - 1 && (
+                        <svg className="compare-arrow" viewBox="0 0 24 24" fill="none">
+                          <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                      )}
+                    </div>
+                  ))}
+                  <div className="compare-verdict compare-verdict-fast">
+                    <span className="compare-verdict-label">Minutes per document</span>
+                    <span className="compare-verdict-sub">Every finding cited, every decision auditable, GDPR enforced</span>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
           </div>
         </div>
       </section>
 
-      {/* Deployment timeline */}
+      {/* ── Pipeline steps ──────────────────────────────────────── */}
       <section style={{ background: "var(--dark-2)" }}>
+        <div className="wrap">
+          <ScrollReveal><div className="eyebrow">The pipeline</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Six stages, one tenancy</h2></ScrollReveal>
+
+          <div className="pipeline-grid">
+            {pipelineSteps.map((s, i) => (
+              <ScrollReveal key={s.num} delay={i * 0.06}>
+                <div className="pipeline-card">
+                  <span className="pipeline-num">{s.num}</span>
+                  <h3 className="pipeline-title">{s.title}</h3>
+                  <p className="pipeline-line">{s.line}</p>
+                  <p className="pipeline-detail">{s.detail}</p>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Deployment timeline ──────────────────────────────── */}
+      <section className="plain">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Deployment</div></ScrollReveal>
           <ScrollReveal delay={0.06}><h2 className="sec">Live in four weeks, runs continuously</h2></ScrollReveal>
@@ -171,8 +196,8 @@ export default function HowItWorks() {
         </div>
       </section>
 
-      {/* What you get */}
-      <section className="plain">
+      {/* ── What you get ──────────────────────────────────────── */}
+      <section style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">What you get</div></ScrollReveal>
           <div className="flow-outcomes">
@@ -196,8 +221,8 @@ export default function HowItWorks() {
             </ScrollReveal>
             <ScrollReveal delay={0.18}>
               <div className="flow-out">
-                <span className="flow-out-num">GxP-ready</span>
-                <p>21 CFR Part 11 / Annex 11</p>
+                <span className="flow-out-num">GDPR</span>
+                <p>Data residency enforced</p>
               </div>
             </ScrollReveal>
           </div>
