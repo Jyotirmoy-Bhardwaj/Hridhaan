@@ -4,11 +4,12 @@ import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 
 const rulePackLinks = [
-  { href: "/use-cases#dual-use", icon: "shield", title: "Biosecurity Screening", desc: "Dual-use risk in research proposals" },
-  { href: "/use-cases#export-control", icon: "export", title: "Export Control", desc: "Technical content against control lists" },
-  { href: "/use-cases#pharmacovigilance", icon: "pulse", title: "Pharmacovigilance Triage", desc: "Adverse event cases and narratives" },
-  { href: "/use-cases#capa", icon: "clip", title: "Quality Investigations", desc: "Deviation and CAPA evidence base" },
-  { href: "/use-cases#submission", icon: "docs", title: "Submission Consistency", desc: "Contradictions across submission modules" },
+  { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "90-day bottleneck in adverse event case processing" },
+  { href: "/product#csr", icon: "docs", title: "HelixStudy", desc: "500-page reports reviewed by exhausted statisticians" },
+  { href: "/product#submission", icon: "clip", title: "HelixProof", desc: "One contradiction buried across thousands of pages" },
+  { href: "/product#capa", icon: "clip", title: "HelixTrace", desc: "Evidence assembly takes longer than the investigation" },
+  { href: "/product#risk-register", icon: "shield", title: "HelixRisk", desc: "Risk registers live in spreadsheets and fall out of date" },
+  { href: "/product#literature", icon: "export", title: "HelixWatch", desc: "New publications outpace human review capacity" },
 ];
 
 function MenuIcon({ icon }: { icon: string }) {
@@ -47,7 +48,7 @@ export default function Nav() {
   return (
     <nav className={`nav${scrolled ? " scrolled" : ""}`} id="nav">
       <div className="wrap">
-        <Link className="brand" href="/">NeuroVigil</Link>
+        <Link className="brand" href="/">NeuroHelix</Link>
         <div className="nav-links">
           <div className={`has-menu${menuOpen ? " open" : ""}`} ref={menuRef}>
             <button
@@ -66,11 +67,10 @@ export default function Nav() {
                   <span className="mi-t"><b>{rp.title}</b><span>{rp.desc}</span></span>
                 </Link>
               ))}
-              <Link className="mi all" href="/use-cases" onClick={() => setMenuOpen(false)}>All use cases &rarr;</Link>
+              <Link className="mi all" href="/product" onClick={() => setMenuOpen(false)}>All products &rarr;</Link>
             </div>
           </div>
-          <Link href="/use-cases">Use cases</Link>
-          <Link href="/#assurance">Assurance</Link>
+          <Link href="/how-it-works">How it works</Link>
           <Link href="/about">About</Link>
         </div>
         <div className="nav-spacer" />

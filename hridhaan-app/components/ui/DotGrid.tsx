@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useCallback } from "react";
 
-const SYM_SPACING = 12;
+const SYM_SPACING = 15;
 const MOUSE_RADIUS = 180;
 const LINE_DIST = 55;
 const LINE_DIST_SQ = LINE_DIST * LINE_DIST;
@@ -132,7 +132,7 @@ export default function DotGrid() {
 
     const symbolCx = w / 2;
     const symbolCy = h / 2;
-    const symbolSize = Math.min(w, h) * 0.62;
+    const symbolSize = Math.min(w, h) * 0.72;
     centerRef.current = { cx: symbolCx, cy: symbolCy };
 
     if (symbolSize < 40) {
@@ -165,7 +165,7 @@ export default function DotGrid() {
         if (zone === 0) continue;
 
         const rnd3 = seededRandom(Math.round(bx) + 31, Math.round(by) + 47);
-        if (rnd3 < 0.22) continue;
+        if (rnd3 < 0.30) continue;
 
         const sector = getSector(fx, fy, symbolCx, symbolCy);
 

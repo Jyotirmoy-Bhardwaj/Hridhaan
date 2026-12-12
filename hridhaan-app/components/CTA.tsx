@@ -1,8 +1,8 @@
 import ScrollReveal from "./ui/ScrollReveal";
 
 export default function CTA({
-  title = "Four weeks, on your own documents",
-  description = "Inside your environment. Measured baseline numbers, a working prototype, success criteria agreed in writing first.",
+  title = "Live in four weeks, on your own documents",
+  description = "Deployed inside your environment. Baseline measured, success criteria agreed in writing — before work begins.",
 }: {
   title?: string;
   description?: string;

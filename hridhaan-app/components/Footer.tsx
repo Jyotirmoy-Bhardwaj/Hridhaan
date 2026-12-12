@@ -5,10 +5,10 @@ export default function Footer() {
     <footer>
       <div className="wrap">
         <div className="foot-top">
-          <span className="brand">NeuroVigil <span className="dot">by Hridhaan.ai</span></span>
+          <span className="brand">NeuroHelix <span className="dot">by Hridhaan.ai</span></span>
           <div className="foot-cta">
             <a className="btn" href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a>
-            <Link className="btn ghost" href="/use-cases">Use cases</Link>
+            <Link className="btn ghost" href="/product">Product</Link>
           </div>
         </div>
 
@@ -23,13 +23,16 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h4>Use cases</h4>
+            <h4>Rule packs</h4>
             <ul>
-              <li><Link href="/use-cases#dual-use">Dual-use &amp; biosecurity</Link></li>
-              <li><Link href="/use-cases#export-control">Export control</Link></li>
-              <li><Link href="/use-cases#pharmacovigilance">Pharmacovigilance</Link></li>
-              <li><Link href="/use-cases#capa">Deviation &amp; CAPA</Link></li>
-              <li><Link href="/use-cases#submission">Submission consistency</Link></li>
+              <li><Link href="/product#pharmacovigilance">HelixSignal</Link></li>
+              <li><Link href="/product#csr">HelixStudy</Link></li>
+              <li><Link href="/product#submission">HelixProof</Link></li>
+              <li><Link href="/product#capa">HelixTrace</Link></li>
+              <li><Link href="/product#risk-register">HelixRisk</Link></li>
+              <li><Link href="/product#literature">HelixWatch</Link></li>
+              <li><Link href="/product#dual-use">HelixGuard</Link></li>
+              <li><Link href="/product#export-control">HelixGate</Link></li>
             </ul>
           </div>
           <div>

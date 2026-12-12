@@ -10,14 +10,14 @@ const specs = [
     value: 100,
     suffix: "%",
     label: "Cited",
-    desc: "Every finding links to the passage that triggered it. No finding without a source.",
+    desc: "Every finding traces back to the source passage. No citation, no finding.",
     color: "var(--blue)",
   },
   {
     value: 10,
     suffix: "x",
     label: "Reproducible",
-    desc: "Same document, same rulebook version, same findings — verified across 10 consecutive runs.",
+    desc: "Same document and rulebook version produce the same result — verified across 10 consecutive runs.",
     color: "var(--violet)",
   },
   {
@@ -40,7 +40,7 @@ export default function SpecCards() {
           <div className="eyebrow">Specifications</div>
         </ScrollReveal>
         <ScrollReveal delay={0.06}>
-          <h2 className="sec">What NeuroVigil guarantees</h2>
+          <h2 className="sec">What NeuroHelix guarantees</h2>
         </ScrollReveal>
         <div className="spec-grid">
           {specs.map((s, i) => (

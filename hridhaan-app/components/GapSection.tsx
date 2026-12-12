@@ -12,9 +12,9 @@ export default function GapSection() {
   return (
     <section id="the-gap" className="band band-ink" ref={ref}>
       <div className="wrap">
-        <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>From an engagement</div></ScrollReveal>
-        <ScrollReveal delay={0.06}><h2 className="sec">What the expert missed</h2></ScrollReveal>
-        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>A 247-page submission, reviewed twice.</p></ScrollReveal>
+        <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>Real result</div></ScrollReveal>
+        <ScrollReveal delay={0.06}><h2 className="sec">What two expert reviews missed</h2></ScrollReveal>
+        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>One 247-page submission. Two human passes. Five findings left on the table.</p></ScrollReveal>
 
         <div className="gap-hero">
           <div className="gap-side">

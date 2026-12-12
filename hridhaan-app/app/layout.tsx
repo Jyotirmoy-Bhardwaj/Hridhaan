@@ -5,11 +5,11 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: {
-    default: "NeuroVigil by Hridhaan.ai — Agentic review for regulated decisions",
-    template: "%s — NeuroVigil by Hridhaan.ai",
+    default: "NeuroHelix by Hridhaan.ai — Agentic AI infrastructure for regulated life sciences",
+    template: "%s — NeuroHelix by Hridhaan.ai",
   },
   description:
-    "NeuroVigil is an agentic review engine for regulated decisions. It reads every document, maps it against a dated rulebook, and returns findings that cite their own evidence — with a full audit trail and generated validation documentation.",
+    "NeuroHelix is agentic AI infrastructure for regulated life sciences. Deployed inside your cloud, it reads every document, maps it against a dated rulebook, and returns findings that cite their own evidence — with a full audit trail and generated validation documentation.",
   metadataBase: new URL("https://hridhaan.ai"),
   openGraph: {
     type: "website",
