@@ -41,7 +41,7 @@ export default function About() {
                   PhD in Economics from Inland Norway University of Applied Sciences.
                   In her postdoctoral work she taught predictive analytics and machine learning,
                   and published deep learning research in IEEE Access.
-                  She owns the evaluation sets every NeuroHelix rule pack is scored against.
+                  She owns the evaluation sets every NeuroHelix AI rule pack is scored against.
                 </p>
               </div>
             </div>

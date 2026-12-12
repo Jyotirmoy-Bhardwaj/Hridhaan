@@ -157,7 +157,7 @@ export default function Walkthrough() {
               <div className="verdict">
                 <div className="lbl">Outcome</div>
                 <div className="val">Highest risk grade &mdash; mandatory expert review</div>
-                <p className="note">Routed to a named assessor with findings, citations and a drafted memo. HridhaanAI approves nothing.</p>
+                <p className="note">Routed to a named assessor with findings, citations and a drafted memo. NeuroHelix AI approves nothing.</p>
               </div>
             </div>
           </div>

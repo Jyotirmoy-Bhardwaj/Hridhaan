@@ -48,7 +48,7 @@ export default function Nav() {
   return (
     <nav className={`nav${scrolled ? " scrolled" : ""}`} id="nav">
       <div className="wrap">
-        <Link className="brand" href="/">NeuroHelix</Link>
+        <Link className="brand" href="/">NeuroHelix AI</Link>
         <div className="nav-links">
           <div className={`has-menu${menuOpen ? " open" : ""}`} ref={menuRef}>
             <button

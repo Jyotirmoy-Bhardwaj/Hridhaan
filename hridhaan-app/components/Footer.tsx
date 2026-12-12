@@ -5,7 +5,7 @@ export default function Footer() {
     <footer>
       <div className="wrap">
         <div className="foot-top">
-          <span className="brand">NeuroHelix <span className="dot">by Hridhaan.ai</span></span>
+          <span className="brand">NeuroHelix AI <span className="dot">by Hridhaan.ai</span></span>
           <div className="foot-cta">
             <a className="btn" href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a>
             <Link className="btn ghost" href="/product">Product</Link>
@@ -14,12 +14,12 @@ export default function Footer() {
 
         <div className="foot-cols">
           <div>
-            <h4>Product</h4>
+            <h4>Platform</h4>
             <ul>
-              <li><Link href="/#output">What it produces</Link></li>
+              <li><Link href="/#output">Output</Link></li>
               <li><Link href="/#architecture">Architecture</Link></li>
-              <li><Link href="/#rule-packs">Rule packs</Link></li>
               <li><Link href="/#assurance">Assurance</Link></li>
+              <li><Link href="/how-it-works">How it works</Link></li>
             </ul>
           </div>
           <div>
@@ -39,9 +39,7 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               <li><Link href="/about">About</Link></li>
-              <li><Link href="/about#manifesto">Manifesto</Link></li>
-              <li><Link href="/about#track-record">Track record</Link></li>
-              <li><Link href="/about#how-we-work">How we work</Link></li>
+              <li><Link href="/product">Product</Link></li>
             </ul>
           </div>
           <div>

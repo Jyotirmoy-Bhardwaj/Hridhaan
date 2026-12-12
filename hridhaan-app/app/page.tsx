@@ -16,7 +16,7 @@ export default function Home() {
         <div className="wrap hero-wrap">
           <div className="hero-text">
             <ScrollReveal delay={0.1}>
-              <h1>Neuro<span className="h1-accent">Helix</span></h1>
+              <h1>Neuro<span className="h1-accent">Helix</span> AI</h1>
             </ScrollReveal>
             <ScrollReveal delay={0.16}>
               <p className="sub hero-desc">Agentic AI infrastructure for regulated life sciences.</p>
