@@ -15,9 +15,9 @@ const specs = [
   },
   {
     value: 10,
-    suffix: "x",
+    suffix: "/10",
     label: "Reproducible",
-    desc: "Same document and rulebook version produce the same result — verified across 10 consecutive runs.",
+    desc: "Identical results across 10 consecutive runs — same document, same rulebook version.",
     color: "var(--violet)",
   },
   {

@@ -25,21 +25,16 @@ export default function Footer() {
           <div>
             <h4>Rule packs</h4>
             <ul>
-              <li><Link href="/product#pharmacovigilance">HelixSignal</Link></li>
-              <li><Link href="/product#csr">HelixStudy</Link></li>
-              <li><Link href="/product#submission">HelixProof</Link></li>
-              <li><Link href="/product#capa">HelixTrace</Link></li>
-              <li><Link href="/product#risk-register">HelixRisk</Link></li>
-              <li><Link href="/product#literature">HelixWatch</Link></li>
-              <li><Link href="/product#dual-use">HelixGuard</Link></li>
-              <li><Link href="/product#export-control">HelixGate</Link></li>
+              <li><Link href="/product#dual-use">HelixGuard</Link> <span className="foot-tag">available</span></li>
+              <li><Link href="/product#export-control">HelixGate</Link> <span className="foot-tag">available</span></li>
+              <li><Link href="/product">6 more planned</Link></li>
             </ul>
           </div>
           <div>
             <h4>Company</h4>
             <ul>
               <li><Link href="/about">About</Link></li>
-              <li><Link href="/product">Product</Link></li>
+              <li><Link href="/how-it-works">How it works</Link></li>
             </ul>
           </div>
           <div>
@@ -52,7 +47,7 @@ export default function Footer() {
         </div>
 
         <div className="foot-legal">
-          <span>&copy; 2026 HridhaanAI Systems</span>
+          <span>&copy; 2026 Hridhaan.ai</span>
           <span className="set">
             <span>DPA and sub-processor list available on request</span>
             <Link href="/">hridhaan.ai</Link>

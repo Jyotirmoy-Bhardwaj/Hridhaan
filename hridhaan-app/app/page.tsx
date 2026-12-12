@@ -45,6 +45,7 @@ export default function Home() {
             <p className="lede">
               Experts spend days reading documents and compiling proof &mdash; not making the decision.
               When regulations change, every past assessment needs re-checking by hand.
+              A project that was clear at approval can drift into risk years later, and nobody is watching.
             </p>
           </ScrollReveal>
         </div>

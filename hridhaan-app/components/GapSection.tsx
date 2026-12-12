@@ -12,9 +12,9 @@ export default function GapSection() {
   return (
     <section id="the-gap" className="band band-ink" ref={ref}>
       <div className="wrap">
-        <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>Real result</div></ScrollReveal>
+        <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>Illustrative test</div></ScrollReveal>
         <ScrollReveal delay={0.06}><h2 className="sec">What two expert reviews missed</h2></ScrollReveal>
-        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>One 247-page submission. Two human passes. Five findings left on the table.</p></ScrollReveal>
+        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>Test run on a 247-page public document. Two human passes. Five findings left on the table.</p></ScrollReveal>
 
         <div className="gap-hero">
           <div className="gap-side">
@@ -69,7 +69,7 @@ export default function GapSection() {
               <ul className="flags">
                 <li className="crit">
                   <svg className="fic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 18.5 17H1.5z" /><path d="M10 8v3.6" /><circle cx="10" cy="14.2" r=".9" /></svg>
-                  One critical export-control issue detected
+                  One critical dual-use risk detected
                 </li>
                 <li className="ok">
                   <svg className="fic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" /><path d="m6.3 10.3 2.6 2.6 4.8-5.2" /></svg>

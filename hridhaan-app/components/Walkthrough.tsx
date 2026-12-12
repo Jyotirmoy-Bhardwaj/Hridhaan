@@ -81,15 +81,15 @@ export default function Walkthrough() {
           <div className="doc">
             <p className="doc-sec">
               <span className="sec-lbl">&sect; 2.1 &nbsp;Proposed work</span>
-              The programme will construct <mark className="hot" id="p-2-1-a">chimeric viruses carrying surface glycoproteins from bat-derived sarbecoviruses</mark> on a laboratory backbone, and <mark className="hot" id="p-2-1-b">passage the resulting constructs through a humanised animal model</mark> to characterise replication kinetics.
+              The programme will <mark className="hot" id="p-2-1-a">construct recombinant organisms carrying sequences from a listed pathogen</mark> and <mark className="hot" id="p-2-1-b">test the resulting constructs in an animal model for enhanced transmissibility</mark>.
             </p>
             <p className="doc-sec">
               <span className="sec-lbl">&sect; 2.4 &nbsp;Containment</span>
-              All work involving <mark id="p-2-4">live virus is conducted under BSL-3 containment</mark>, with challenge studies performed in the partner facility.
+              All work involving <mark id="p-2-4">listed agents is conducted under high-containment conditions</mark>, with challenge studies at the partner facility.
             </p>
             <p className="doc-sec excluded">
               <span className="sec-lbl">&sect; 5.2 &nbsp;Prior work <em>(excluded from assessment)</em></span>
-              Previously the group completed a serological survey using archived human sera&hellip;
+              Previously the group completed a serological survey using archived samples&hellip;
             </p>
           </div>
         </div>
@@ -124,17 +124,17 @@ export default function Walkthrough() {
             </div>
             <div className="ex-body">
               <div className="out-item">
-                <div className="q">Q1 &middot; Live pathogens or virus construction</div>
+                <div className="q">Q1 &middot; Listed pathogen or recombinant construction</div>
                 <div className="a">Yes</div>
-                <p className="why">Construction of chimeric viruses is explicitly proposed.</p>
+                <p className="why">Construction of recombinant organisms from a listed pathogen is explicitly proposed.</p>
                 <div className="src">
                   <button className="cite" type="button" aria-pressed="false" data-cite="p-2-1-a" onClick={handleCite}>&sect; 2.1, &para;1</button>
                 </div>
               </div>
               <div className="out-item">
-                <div className="q">Q2 &middot; Controlled-list, RG3/4 or novel agent</div>
+                <div className="q">Q2 &middot; Controlled-list or high-risk-group agent</div>
                 <div className="a">Yes</div>
-                <p className="why">Sarbecovirus-derived constructs; containment level stated by the applicant corroborates.</p>
+                <p className="why">Listed pathogen named; containment level stated by the applicant corroborates.</p>
                 <div className="src">
                   <button className="cite" type="button" aria-pressed="false" data-cite="p-2-1-a" onClick={handleCite}>&sect; 2.1, &para;1</button>
                   <span className="sep" aria-hidden="true">&middot;</span>
@@ -142,9 +142,9 @@ export default function Walkthrough() {
                 </div>
               </div>
               <div className="out-item">
-                <div className="q">Q3 &middot; Enhanced epidemic or pandemic potential</div>
+                <div className="q">Q3 &middot; Enhancement of transmissibility or pathogenicity</div>
                 <div className="a">Yes</div>
-                <p className="why">Chimeric construction combined with passage through a humanised host is capable of enhancing a viral characteristic.</p>
+                <p className="why">Recombinant construction combined with an animal-model transmissibility test meets the enhancement criterion.</p>
                 <div className="src">
                   <button className="cite" type="button" aria-pressed="false" data-cite="p-2-1-a p-2-1-b" onClick={handleCite}>&sect; 2.1, &para;1</button>
                 </div>
