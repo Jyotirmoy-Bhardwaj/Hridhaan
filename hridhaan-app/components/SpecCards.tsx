@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef } from "react";
-import { useInView } from "framer-motion";
 import ScrollReveal from "./ui/ScrollReveal";
 import AnimatedCounter from "./ui/AnimatedCounter";
 
@@ -30,11 +29,8 @@ const specs = [
 ];
 
 export default function SpecCards() {
-  const ref = useRef<HTMLElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-10%" });
-
   return (
-    <section className="specs plain" ref={ref} style={{ background: "var(--dark-2)" }}>
+    <section className="specs plain" style={{ background: "var(--dark-2)" }}>
       <div className="wrap">
         <ScrollReveal>
           <div className="eyebrow">Specifications</div>
@@ -47,14 +43,7 @@ export default function SpecCards() {
             <ScrollReveal key={s.label} delay={i * 0.08}>
               <div className="spec-card">
                 <div className="spec-val" style={{ color: s.color }}>
-                  {inView ? (
-                    <>
-                      <AnimatedCounter target={s.value} />
-                      {s.suffix}
-                    </>
-                  ) : (
-                    " "
-                  )}
+                  <AnimatedCounter target={s.value} suffix={s.suffix} />
                 </div>
                 <div className="spec-label">{s.label}</div>
                 <p className="spec-desc">{s.desc}</p>

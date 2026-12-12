@@ -5,9 +5,11 @@ import { useInView, motion, useMotionValue, useTransform, animate } from "framer
 
 export default function AnimatedCounter({
   target,
+  suffix = "",
   className = "",
 }: {
   target: number;
+  suffix?: string;
   className?: string;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -32,7 +34,7 @@ export default function AnimatedCounter({
 
   return (
     <motion.span ref={ref} className={className}>
-      {display !== null ? display : " "}
+      {display !== null ? `${display}${suffix}` : " "}
     </motion.span>
   );
 }
