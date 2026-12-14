@@ -31,6 +31,18 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Trusted by */}
+      <section className="trust-strip">
+        <div className="wrap">
+          <div className="trust-label">Built with</div>
+          <div className="trust-logos">
+            <div className="trust-logo-placeholder">Microsoft Azure</div>
+            <div className="trust-logo-placeholder">University of Agder</div>
+            <div className="trust-logo-placeholder">Inland Norway University</div>
+          </div>
+        </div>
+      </section>
+
       {/* Problem */}
       <section className="problem plain">
         <div className="wrap">
@@ -127,6 +139,55 @@ export default function Home() {
           <ScrollReveal><div className="mark">Why this matters</div></ScrollReveal>
           <ScrollReveal delay={0.08}><p className="big">New models commoditise reasoning, not evidence.</p></ScrollReveal>
           <ScrollReveal delay={0.14}><p className="sub">No model can tell you which rulebook version applied, or carry a named person&rsquo;s signature.</p></ScrollReveal>
+        </div>
+      </section>
+
+      {/* Expert quote */}
+      <section className="quote-block plain">
+        <div className="wrap">
+          <ScrollReveal>
+            <blockquote className="expert-quote">
+              <p>&ldquo;Placeholder for a quote from a domain expert, regulatory advisor, or early adopter endorsing the approach.&rdquo;</p>
+              <footer className="expert-attr">
+                <div className="expert-avatar-placeholder">?</div>
+                <div>
+                  <cite className="expert-name">Expert Name</cite>
+                  <span className="expert-role">Role, Organisation</span>
+                </div>
+              </footer>
+            </blockquote>
+          </ScrollReveal>
+        </div>
+      </section>
+
+      {/* News / updates */}
+      <section className="plain" style={{ background: "var(--dark-2)" }}>
+        <div className="wrap">
+          <ScrollReveal><div className="eyebrow">News &amp; updates</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Latest from Hridhaan.ai</h2></ScrollReveal>
+          <div className="news-grid">
+            <ScrollReveal>
+              <div className="news-card">
+                <span className="news-date">Coming soon</span>
+                <h3 className="news-title">HelixGuard benchmark results</h3>
+                <p className="news-desc">Performance on a public dual-use biosecurity corpus, compared with expert consensus.</p>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={0.06}>
+              <div className="news-card">
+                <span className="news-date">Coming soon</span>
+                <h3 className="news-title">Why risk assessment fails at scale</h3>
+                <p className="news-desc">A short paper on the evidence-assembly bottleneck in regulated life sciences.</p>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={0.12}>
+              <div className="news-card">
+                <span className="news-date">Coming soon</span>
+                <h3 className="news-title">Hridhaan.ai at [Conference]</h3>
+                <p className="news-desc">Live demo of NeuroHelix AI on a 200-page regulatory submission.</p>
+              </div>
+            </ScrollReveal>
+          </div>
         </div>
       </section>
 
