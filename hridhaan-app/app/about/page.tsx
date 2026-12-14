@@ -73,6 +73,47 @@ export default function About() {
         </div>
       </section>
 
+      {/* Advisory board */}
+      <section style={{ background: "var(--dark-2)" }}>
+        <div className="wrap">
+          <ScrollReveal><div className="eyebrow">Advisory board</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Domain expertise across the stack</h2></ScrollReveal>
+
+          <div className="advisor-grid">
+            <ScrollReveal delay={0.08}>
+              <div className="advisor-card">
+                <div className="advisor-avatar">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="24" cy="18" r="8" /><path d="M8 42c0-8.8 7.2-16 16-16s16 7.2 16 16" /></svg>
+                </div>
+                <h3>Regulatory Affairs Advisor</h3>
+                <p className="advisor-spec">EMA / FDA submissions, GxP validation, 21 CFR Part 11</p>
+                <span className="advisor-status">Joining soon</span>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={0.14}>
+              <div className="advisor-card">
+                <div className="advisor-avatar">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="24" cy="18" r="8" /><path d="M8 42c0-8.8 7.2-16 16-16s16 7.2 16 16" /></svg>
+                </div>
+                <h3>Biosecurity &amp; Dual-Use Expert</h3>
+                <p className="advisor-spec">Dual-use research policy, select agent oversight, national security frameworks</p>
+                <span className="advisor-status">Joining soon</span>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={0.2}>
+              <div className="advisor-card">
+                <div className="advisor-avatar">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="24" cy="18" r="8" /><path d="M8 42c0-8.8 7.2-16 16-16s16 7.2 16 16" /></svg>
+                </div>
+                <h3>AI / ML Engineer</h3>
+                <p className="advisor-spec">NLP, document understanding, retrieval-augmented generation, evaluation pipelines</p>
+                <span className="advisor-status">Joining soon</span>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
       {/* Clients */}
       <section style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
