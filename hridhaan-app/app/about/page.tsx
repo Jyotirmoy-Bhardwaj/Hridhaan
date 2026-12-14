@@ -73,63 +73,54 @@ export default function About() {
         </div>
       </section>
 
-      {/* Advisory board */}
-      <section style={{ background: "var(--dark-2)" }}>
+      {/* Join our mission */}
+      <section className="join-mission" style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
-          <ScrollReveal><div className="eyebrow">Advisory board</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Domain expertise across the stack</h2></ScrollReveal>
+          <ScrollReveal><div className="eyebrow">Work with us</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">We&rsquo;re building the advisory board</h2></ScrollReveal>
+          <ScrollReveal delay={0.1}>
+            <p className="lede" style={{ maxWidth: "58ch" }}>
+              We&rsquo;re looking for domain experts who want to shape how AI is used in
+              regulated life sciences &mdash; not as employees, but as advisors with
+              equity and co-authorship.
+            </p>
+          </ScrollReveal>
 
           <div className="advisor-grid">
-            <ScrollReveal delay={0.08}>
-              <div className="advisor-card">
-                <div className="advisor-avatar">
-                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="24" cy="18" r="8" /><path d="M8 42c0-8.8 7.2-16 16-16s16 7.2 16 16" /></svg>
-                </div>
-                <h3>Regulatory Affairs Advisor</h3>
-                <p className="advisor-spec">EMA / FDA submissions, GxP validation, 21 CFR Part 11</p>
-                <span className="advisor-status">Joining soon</span>
-              </div>
-            </ScrollReveal>
             <ScrollReveal delay={0.14}>
               <div className="advisor-card">
-                <div className="advisor-avatar">
-                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="24" cy="18" r="8" /><path d="M8 42c0-8.8 7.2-16 16-16s16 7.2 16 16" /></svg>
+                <div className="advisor-icon">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="6" y="10" width="36" height="28" rx="3" /><path d="M6 18h36" /><path d="M16 26h8M16 32h16" /></svg>
                 </div>
-                <h3>Biosecurity &amp; Dual-Use Expert</h3>
-                <p className="advisor-spec">Dual-use research policy, select agent oversight, national security frameworks</p>
-                <span className="advisor-status">Joining soon</span>
+                <h3>Regulatory affairs</h3>
+                <p className="advisor-spec">EMA or FDA submission experience. You know what auditors actually look for.</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.2}>
               <div className="advisor-card">
-                <div className="advisor-avatar">
-                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="24" cy="18" r="8" /><path d="M8 42c0-8.8 7.2-16 16-16s16 7.2 16 16" /></svg>
+                <div className="advisor-icon">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M24 4v8M4 24h8M36 24h8M24 36v8" /><circle cx="24" cy="24" r="10" /><path d="M18 24a6 6 0 0 1 12 0" /></svg>
                 </div>
-                <h3>AI / ML Engineer</h3>
-                <p className="advisor-spec">NLP, document understanding, retrieval-augmented generation, evaluation pipelines</p>
-                <span className="advisor-status">Joining soon</span>
+                <h3>Biosecurity &amp; dual-use</h3>
+                <p className="advisor-spec">Dual-use research policy, oversight frameworks, or national security background.</p>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={0.26}>
+              <div className="advisor-card">
+                <div className="advisor-icon">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M14 34V22l10-10 10 10v12" /><path d="M20 34v-8h8v8" /><path d="M4 44h40" /></svg>
+                </div>
+                <h3>Pharma / biotech</h3>
+                <p className="advisor-spec">Drug safety, pharmacovigilance, or clinical operations. You&rsquo;ve lived the process we&rsquo;re automating.</p>
               </div>
             </ScrollReveal>
           </div>
-        </div>
-      </section>
 
-      {/* Clients */}
-      <section style={{ background: "var(--dark-2)" }}>
-        <div className="wrap">
-          <ScrollReveal><div className="eyebrow">Clients</div></ScrollReveal>
-          <ScrollReveal delay={0.06}>
-            <p className="lede" style={{ opacity: 0.5 }}>Coming soon</p>
-          </ScrollReveal>
-        </div>
-      </section>
-
-      {/* Funders */}
-      <section className="plain">
-        <div className="wrap">
-          <ScrollReveal><div className="eyebrow">Funders</div></ScrollReveal>
-          <ScrollReveal delay={0.06}>
-            <p className="lede" style={{ opacity: 0.5 }}>Coming soon</p>
+          <ScrollReveal delay={0.3}>
+            <div className="join-cta">
+              <p className="join-offer"><strong>What we offer:</strong> advisory equity, co-authorship on published benchmarks, and a seat at the table for a product entering a space with no incumbent.</p>
+              <a href="mailto:hello@hridhaan.ai" className="btn">Get in touch</a>
+            </div>
           </ScrollReveal>
         </div>
       </section>
