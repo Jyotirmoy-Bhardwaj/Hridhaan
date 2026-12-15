@@ -2,8 +2,7 @@
 
 import { useState } from "react";
 
-// Create a free form at https://formspree.io and paste its ID here (e.g. "xqkrjyzw")
-const FORMSPREE_ID = "YOUR_FORM_ID";
+const FORMSPREE_ID = "xzeggqjq";
 
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
