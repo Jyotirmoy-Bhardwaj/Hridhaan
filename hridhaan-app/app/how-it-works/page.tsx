@@ -5,57 +5,56 @@ import CTA from "@/components/CTA";
 
 const manualSteps = [
   { icon: "\u{1F4C4}", label: "Document arrives" },
-  { icon: "\u{1F9D1}‍\u{1F4BB}", label: "Expert reads manually" },
-  { icon: "\u{270D}️", label: "Writes judgment" },
-  { icon: "\u{1F4E4}", label: "Report filed" },
+  { icon: "\u{1F9D1}‍\u{1F4BB}", label: "Reviewer searches and reads" },
+  { icon: "\u{270D}️", label: "Interprets criteria, assembles evidence" },
+  { icon: "\u{1F4E4}", label: "Decision filed, limited traceability" },
 ];
 
 const aiSteps = [
-  { icon: "\u{1F4C4}", label: "Document arrives" },
-  { icon: "\u{1F916}", label: "Agent reads every page" },
-  { icon: "⚠️", label: "Risks identified & cited" },
-  { icon: "\u{1F9D1}‍⚖️", label: "Escalated to reviewer" },
-  { icon: "\u{1F5C4}️", label: "Data layer: audit trail" },
-  { icon: "✅", label: "Compliance check" },
-  { icon: "\u{1F512}", label: "GDPR & data governance" },
+  { icon: "\u{1F4C4}", label: "Document ingested from agreed source" },
+  { icon: "\u{1F916}", label: "Pipeline parses full document set" },
+  { icon: "\u{1F50D}", label: "Rule pack identifies criteria with linked evidence" },
+  { icon: "⚠️", label: "Uncertainty escalated to people" },
+  { icon: "\u{1F9D1}‍⚖️", label: "Assessment prepared for reviewer" },
+  { icon: "✅", label: "Reviewer actions and versions recorded" },
 ];
 
 const pipelineSteps = [
   {
     num: "01",
     title: "Deploy",
-    line: "Single-tenant deployment.",
-    detail: "Your cloud tenancy — private endpoints, zero data egress.",
+    line: "Customer cloud environment.",
+    detail: "Configure the platform in the agreed customer cloud environment, including network, identity and security boundaries.",
   },
   {
     num: "02",
     title: "Ingest",
-    line: "Full document ingestion.",
-    detail: "Full documents, not summaries. Thousands of pages in minutes.",
+    line: "Full document processing.",
+    detail: "Process the agreed document types and sources; extract document structure and relevant content.",
   },
   {
     num: "03",
     title: "Assess",
-    line: "Agent identifies risk.",
-    detail: "Each finding cites the rule version and the passage that triggered it. Listed agents are always flagged, regardless of model output.",
+    line: "Rule-pack assessment.",
+    detail: "Apply the configured, dated rule pack and identify relevant criteria. Each finding is linked to supporting source material.",
   },
   {
     num: "04",
     title: "Escalate",
-    line: "Human stays in the loop.",
-    detail: "Uncertainty routes to a named reviewer. The system never clears what it cannot assess.",
+    line: "Human review.",
+    detail: "Route uncertainty, low-confidence cases and mandatory review triggers to the designated reviewer.",
   },
   {
     num: "05",
     title: "Record",
-    line: "Audit trail.",
-    detail: "Every decision, version, and change is stored for the life of the project. E-signature and change control included.",
+    line: "Versioned audit trail.",
+    detail: "Retain the assessment versions, source references, rule-pack versions and reviewer actions in the configured audit trail.",
   },
   {
     num: "06",
-    title: "Comply",
-    line: "Regulatory alignment.",
-    detail: "21 CFR Part 11, Annex 11, GDPR. Data residency enforced. No data leaves your tenancy.",
+    title: "Operate",
+    line: "Governance and operations.",
+    detail: "Integrate with agreed systems and procedures, then monitor, evaluate and manage changes under the deployment’s governance model.",
   },
 ];
 
@@ -65,8 +64,13 @@ export default function HowItWorks() {
       <header className="page-head">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">How it works</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>How the review pipeline works</h1></ScrollReveal>
-          <ScrollReveal delay={0.1}><p className="lede" style={{ maxWidth: "58ch" }}>The same assessment, done differently.</p></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>Weeks of manual review become minutes per document &mdash; with full traceability.</h1></ScrollReveal>
+          <ScrollReveal delay={0.1}><p className="lede" style={{ maxWidth: "58ch" }}>One governed pipeline accelerates assessments across biosecurity, clinical, quality and safety workflows. Everything stays inside your deployment boundary. Findings are linked to evidence. Uncertainty is routed to people.</p></ScrollReveal>
+          <ScrollReveal delay={0.16}>
+            <div className="page-photo">
+              <img src="/assets/lab-workflow.jpg" alt="Scientist working at an automated laboratory workstation" loading="lazy" />
+            </div>
+          </ScrollReveal>
         </div>
       </header>
 
@@ -115,8 +119,8 @@ export default function HowItWorks() {
                     </div>
                   ))}
                   <div className="compare-verdict compare-verdict-fast">
-                    <span className="compare-verdict-label">Minutes per document</span>
-                    <span className="compare-verdict-sub">Every finding cited, every decision auditable, GDPR enforced</span>
+                    <span className="compare-verdict-label">Evidence-linked assessment</span>
+                    <span className="compare-verdict-sub">Every finding cited, uncertainty escalated, versions recorded</span>
                   </div>
                 </div>
               </div>
@@ -129,7 +133,7 @@ export default function HowItWorks() {
       <section style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">The pipeline</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Six stages, one tenancy</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Six stages, one governed deployment</h2></ScrollReveal>
 
           <div className="pipeline-grid">
             {pipelineSteps.map((s, i) => (
@@ -150,7 +154,7 @@ export default function HowItWorks() {
       <section className="plain">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Deployment</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Deployment timeline</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Typical pilot timeline</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <div className="gantt">
               <div className="gantt-header">
@@ -176,62 +180,36 @@ export default function HowItWorks() {
                 </div>
               </div>
               <div className="gantt-row">
-                <div className="gantt-label-col">Validate</div>
+                <div className="gantt-label-col">Evaluate</div>
                 <div className="gantt-track gantt-track-5">
                   <div className="gantt-bar gb-3" style={{ gridColumn: "3 / 5" }}>
-                    <span className="gantt-bar-text">UAT, IQ/OQ/PQ, go live</span>
+                    <span className="gantt-bar-text">Pilot runs against agreed acceptance criteria</span>
                   </div>
                 </div>
               </div>
               <div className="gantt-row">
-                <div className="gantt-label-col">Run</div>
+                <div className="gantt-label-col">Production</div>
                 <div className="gantt-track gantt-track-5">
                   <div className="gantt-bar gb-4" style={{ gridColumn: "5 / 6" }}>
-                    <span className="gantt-bar-text">Product runs continuously</span>
+                    <span className="gantt-bar-text">Validation &amp; go-live with your QA</span>
                   </div>
                 </div>
               </div>
             </div>
           </ScrollReveal>
-        </div>
-      </section>
-
-      {/* ── What you get ──────────────────────────────────────── */}
-      <section style={{ background: "var(--dark-2)" }}>
-        <div className="wrap">
-          <ScrollReveal><div className="eyebrow">What you get</div></ScrollReveal>
-          <div className="flow-outcomes">
-            <ScrollReveal>
-              <div className="flow-out">
-                <span className="flow-out-num">4 weeks</span>
-                <p>Fixed-scope deployment</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal delay={0.06}>
-              <div className="flow-out">
-                <span className="flow-out-num">0 data egress</span>
-                <p>Runs in your cloud</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal delay={0.12}>
-              <div className="flow-out">
-                <span className="flow-out-num">Full trail</span>
-                <p>Every decision auditable</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal delay={0.18}>
-              <div className="flow-out">
-                <span className="flow-out-num">GDPR</span>
-                <p>Data residency enforced</p>
-              </div>
-            </ScrollReveal>
-          </div>
+          <ScrollReveal delay={0.14}>
+            <p className="note-sm" style={{ marginTop: "var(--s3)" }}>
+              Production validation (UAT, IQ/OQ/PQ) is scoped with your quality
+              team and follows your validation procedures &mdash; its timeline
+              depends on your SOPs and intended use.
+            </p>
+          </ScrollReveal>
         </div>
       </section>
 
       <CTA
-        title="Start with your own documents"
-        description="Deployed inside your environment. Baseline and success criteria agreed in writing before work begins."
+        title="Bring your workflow. See the speed difference."
+        description="Book a technical discovery call to review your process, deployment environment and evaluation requirements."
       />
     </>
   );

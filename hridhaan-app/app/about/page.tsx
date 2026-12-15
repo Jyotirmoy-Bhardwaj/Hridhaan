@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export const metadata: Metadata = {
@@ -15,6 +16,14 @@ export default function About() {
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">About</div></ScrollReveal>
           <ScrollReveal delay={0.06}><h1>Building evidence-grade AI for regulated decisions</h1></ScrollReveal>
+          <ScrollReveal delay={0.12}>
+            <p className="lede" style={{ maxWidth: "58ch" }}>
+              Hridhaan.ai is a Norway-based AI company building NeuroHelix AI &mdash;
+              an intelligence engine for regulated life-science workflows. We bring
+              together research rigour, applied AI engineering and a focus on the
+              realities of compliance, traceability and human oversight.
+            </p>
+          </ScrollReveal>
         </div>
       </header>
 
@@ -39,11 +48,12 @@ export default function About() {
                   </a>
                 </span>
                 <p>
-                  PhD in Economics. Postdoctoral researcher at Inland Norway University
-                  of Applied Sciences, where she taught predictive analytics, machine learning,
-                  and deep learning. Previously a business analyst in IT consulting, enabling
-                  digital transformation across organisations in diverse verticals.
-                  She designs the ground-truth benchmarks that measure whether NeuroHelix AI gets it right.
+                  Pooja holds a PhD in Economics and has worked as a postdoctoral researcher
+                  at Inland Norway University of Applied Sciences, where she taught predictive
+                  analytics, machine learning and deep learning. Her earlier experience includes
+                  business analysis and IT consulting across organisational and industry settings.
+                  At NeuroHelix AI, she leads the design of ground-truth benchmarks and evaluation
+                  methods used to assess system performance against expert-labelled decisions.
                 </p>
               </div>
             </div>
@@ -62,10 +72,11 @@ export default function About() {
                   </a>
                 </span>
                 <p>
-                  PhD in Artificial Intelligence from the University of Agder.
-                  Previously agentic AI architect at a Fortune 500 company, delivering use cases
-                  across life sciences, energy, and utilities for clients in diverse verticals.
-                  He builds the infrastructure every NeuroHelix AI rule pack runs on.
+                  Dhananjay holds a PhD in Artificial Intelligence from the University of Agder.
+                  He has worked as an agentic AI architect at a Fortune 500 company, delivering
+                  AI use cases across life sciences, energy and utilities. At NeuroHelix AI,
+                  he leads the platform architecture and engineering that support the configurable
+                  rule packs.
                 </p>
               </div>
             </div>
@@ -73,53 +84,38 @@ export default function About() {
         </div>
       </section>
 
-      {/* Join our mission */}
-      <section className="join-mission" style={{ background: "var(--dark-2)" }}>
+      {/* Based in Norway */}
+      <section className="norway-band">
+        <div className="band-bg" aria-hidden="true" />
+        <div className="band-overlay" aria-hidden="true" />
         <div className="wrap">
-          <ScrollReveal><div className="eyebrow">Work with us</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">We&rsquo;re building the advisory board</h2></ScrollReveal>
+          <ScrollReveal><div className="eyebrow">Based in Norway</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Built in Norway. Designed for Europe and beyond.</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
-            <p className="lede" style={{ maxWidth: "58ch" }}>
-              We&rsquo;re looking for domain experts who want to shape how AI is used in
-              regulated life sciences &mdash; not as employees, but as collaborators
-              who help set the direction and share in what we build.
+            <p className="lede">
+              European data-protection expectations and deployment boundaries are
+              part of our design assumptions, not an afterthought. We work with
+              partners across Europe and internationally where the regulatory
+              context fits.
             </p>
           </ScrollReveal>
+        </div>
+      </section>
 
-          <div className="advisor-grid">
-            <ScrollReveal delay={0.14}>
-              <div className="advisor-card">
-                <div className="advisor-icon">
-                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="6" y="10" width="36" height="28" rx="3" /><path d="M6 18h36" /><path d="M16 26h8M16 32h16" /></svg>
-                </div>
-                <h3>Regulatory affairs</h3>
-                <p className="advisor-spec">EMA or FDA submission experience. You know what auditors actually look for.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal delay={0.2}>
-              <div className="advisor-card">
-                <div className="advisor-icon">
-                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M24 4v8M4 24h8M36 24h8M24 36v8" /><circle cx="24" cy="24" r="10" /><path d="M18 24a6 6 0 0 1 12 0" /></svg>
-                </div>
-                <h3>Biosecurity &amp; dual-use</h3>
-                <p className="advisor-spec">Dual-use research policy, oversight frameworks, or national security background.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal delay={0.26}>
-              <div className="advisor-card">
-                <div className="advisor-icon">
-                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M14 34V22l10-10 10 10v12" /><path d="M20 34v-8h8v8" /><path d="M4 44h40" /></svg>
-                </div>
-                <h3>Pharma / biotech</h3>
-                <p className="advisor-spec">Drug safety, pharmacovigilance, or clinical operations. You&rsquo;ve lived the process we&rsquo;re automating.</p>
-              </div>
-            </ScrollReveal>
-          </div>
-
-          <ScrollReveal delay={0.3}>
-            <div className="join-cta">
-              <p className="join-offer"><strong>What we offer:</strong> co-authorship on published benchmarks, meaningful input into the product roadmap, and a seat at the table for a product entering a space with no incumbent.</p>
-              <a href="mailto:hello@hridhaan.ai" className="btn">Get in touch</a>
+      {/* Work with us */}
+      <section style={{ background: "var(--dark-2)" }}>
+        <div className="wrap">
+          <ScrollReveal><div className="eyebrow">Work with us</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Help shape how AI is evaluated and used in regulated life sciences</h2></ScrollReveal>
+          <ScrollReveal delay={0.1}>
+            <p className="lede" style={{ maxWidth: "58ch" }}>
+              We work with domain professionals, research groups and organisations
+              that want to co-design, evaluate and deploy AI-assisted regulated workflows.
+            </p>
+          </ScrollReveal>
+          <ScrollReveal delay={0.14}>
+            <div style={{ marginTop: "var(--s3)" }}>
+              <Link href="/collaborate" className="btn">See collaboration details</Link>
             </div>
           </ScrollReveal>
         </div>

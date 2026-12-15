@@ -3,11 +3,12 @@
 import { useState, useEffect, useRef } from "react";
 
 const PHRASES = [
-  "Read the document.",
-  "Map to the rulebook.",
-  "Cite every finding.",
-  "Record the trail.",
-  "Route to a reviewer.",
+  "Weeks of review, done in minutes.",
+  "Reviewers evaluate — not search.",
+  "Findings manual review misses.",
+  "Nothing cleared silently.",
+  "Same assessment, every run.",
+  "Audit-ready from day one.",
 ];
 
 const TYPE_SPEED = 55;

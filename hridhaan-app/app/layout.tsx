@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s — Hridhaan.ai",
   },
   description:
-    "NeuroHelix AI is agentic AI infrastructure for regulated life sciences. Deployed inside your cloud, it reads every document, maps it against a dated rulebook, and returns findings that cite their own evidence — with a full audit trail and generated validation documentation.",
+    "NeuroHelix AI accelerates regulated life-science workflows — biosecurity, clinical, quality and safety. Deployed inside your cloud with full traceability, evidence-linked findings and human oversight.",
   metadataBase: new URL("https://hridhaan.ai"),
   openGraph: {
     type: "website",

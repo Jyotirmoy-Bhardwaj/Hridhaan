@@ -3,13 +3,35 @@
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 
-const rulePackLinks = [
-  { href: "/product#dual-use", icon: "shield", title: "HelixGuard", desc: "Biosecurity and dual-use screening" },
-  { href: "/product#export-control", icon: "export", title: "HelixGate", desc: "Export control list screening" },
-  { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "Adverse event case processing" },
-  { href: "/product#csr", icon: "docs", title: "HelixStudy", desc: "Clinical study report review" },
-  { href: "/product#submission", icon: "clip", title: "HelixProof", desc: "Submission contradiction detection" },
-  { href: "/product#capa", icon: "clip", title: "HelixTrace", desc: "Investigation evidence assembly" },
+const domains = [
+  {
+    domain: "Biosecurity & trade compliance",
+    items: [
+      { href: "/product#dual-use", icon: "shield", title: "HelixGuard", desc: "Dual-use risk screening" },
+      { href: "/product#export-control", icon: "export", title: "HelixGate", desc: "Export control screening" },
+    ],
+  },
+  {
+    domain: "Clinical & regulatory",
+    items: [
+      { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "Adverse event triage" },
+      { href: "/product#csr", icon: "docs", title: "HelixStudy", desc: "Clinical study reports" },
+      { href: "/product#submission", icon: "clip", title: "HelixProof", desc: "Submission checks" },
+    ],
+  },
+  {
+    domain: "Quality & risk",
+    items: [
+      { href: "/product#capa", icon: "clip", title: "HelixTrace", desc: "Investigation evidence" },
+      { href: "/product#risk-register", icon: "clip", title: "HelixRisk", desc: "Continuous risk register support" },
+    ],
+  },
+  {
+    domain: "Safety",
+    items: [
+      { href: "/product#literature", icon: "pulse", title: "HelixWatch", desc: "Literature screening" },
+    ],
+  },
 ];
 
 function MenuIcon({ icon }: { icon: string }) {
@@ -60,22 +82,27 @@ export default function Nav() {
               <svg className="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" /></svg>
             </button>
             <div className="menu-panel">
-              <div className="menu-head">Rule packs</div>
-              {rulePackLinks.map((rp) => (
-                <Link className="mi" href={rp.href} key={rp.href} onClick={() => setMenuOpen(false)}>
-                  <span className="mi-ic"><MenuIcon icon={rp.icon} /></span>
-                  <span className="mi-t"><b>{rp.title}</b><span>{rp.desc}</span></span>
-                </Link>
+              {domains.map((d) => (
+                <div key={d.domain} className="menu-domain">
+                  <div className="menu-head">{d.domain}</div>
+                  {d.items.map((item) => (
+                    <Link className="mi" href={item.href} key={item.href} onClick={() => setMenuOpen(false)}>
+                      <span className="mi-ic"><MenuIcon icon={item.icon} /></span>
+                      <span className="mi-t"><b>{item.title}</b><span>{item.desc}</span></span>
+                    </Link>
+                  ))}
+                </div>
               ))}
-              <Link className="mi all" href="/product" onClick={() => setMenuOpen(false)}>All 8 rule packs &rarr;</Link>
+              <Link className="mi all" href="/product" onClick={() => setMenuOpen(false)}>All use cases &rarr;</Link>
             </div>
           </div>
           <Link href="/how-it-works">How it works</Link>
-          <Link href="/about">About</Link>
+          <Link href="/trust">Trust</Link>
           <Link href="/collaborate">Collaborate</Link>
+          <Link href="/about">About</Link>
         </div>
         <div className="nav-spacer" />
-        <a className="btn" href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a>
+        <Link className="btn" href="/contact">Book a call</Link>
       </div>
     </nav>
   );

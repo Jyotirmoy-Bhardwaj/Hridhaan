@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="foot-top">
           <span className="brand">Hridhaan.ai</span>
           <div className="foot-cta">
-            <a className="btn" href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a>
+            <a className="btn" href="mailto:pooja@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a>
             <Link className="btn ghost" href="/product">Product</Link>
           </div>
         </div>
@@ -39,14 +39,15 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               <li><Link href="/about">About</Link></li>
+              <li><Link href="/trust">Trust &amp; Governance</Link></li>
               <li><Link href="/how-it-works">How it works</Link></li>
             </ul>
           </div>
           <div>
             <h4>Contact</h4>
             <ul>
-              <li><a href="mailto:hello@hridhaan.ai">hello@hridhaan.ai</a></li>
-              <li><a href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a></li>
+              <li><a href="mailto:pooja@hridhaan.ai">pooja@hridhaan.ai</a></li>
+              <li><a href="mailto:pooja@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a></li>
             </ul>
           </div>
         </div>

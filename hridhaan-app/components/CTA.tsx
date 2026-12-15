@@ -1,8 +1,9 @@
+import Link from "next/link";
 import ScrollReveal from "./ui/ScrollReveal";
 
 export default function CTA({
-  title = "Start with your own documents",
-  description = "Deployed inside your environment. Baseline and success criteria agreed in writing before work begins.",
+  title = "See the speed difference on your own workflow.",
+  description = "Book a short discovery call — we review your process, agree success criteria and scope a pilot.",
 }: {
   title?: string;
   description?: string;
@@ -20,10 +21,13 @@ export default function CTA({
           <p>{description}</p>
         </ScrollReveal>
         <ScrollReveal delay={0.2}>
-          <a className="btn lg" href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">
-            Book a call
-          </a>
-          <p className="terms">Or write to <a href="mailto:hello@hridhaan.ai">hello@hridhaan.ai</a>.</p>
+          <div className="cta-actions">
+            <Link className="btn lg" href="/contact">
+              Book a discovery call
+            </Link>
+            <Link href="/product" className="btn lg ghost">Explore the platform</Link>
+          </div>
+          <p className="terms">Or write to <a href="mailto:pooja@hridhaan.ai">pooja@hridhaan.ai</a>.</p>
         </ScrollReveal>
       </div>
     </section>

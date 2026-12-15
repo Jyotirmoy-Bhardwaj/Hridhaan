@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import CTA from "@/components/CTA";
 
@@ -8,120 +9,166 @@ export const metadata: Metadata = {
     "NeuroHelix AI: eight rule packs on one engine — biosecurity screening, export control, pharmacovigilance, clinical study reports, regulatory submissions, quality investigations, risk registers, and literature monitoring.",
 };
 
-const products = [
+type RulePack = {
+  id: string;
+  idx: string;
+  title: string;
+  subtitle: string;
+  intro: string;
+  items: string[];
+  outcome: string;
+  maturity: "pilot" | "dev";
+};
+
+const products: RulePack[] = [
   {
     id: "dual-use",
     idx: "RULE PACK 01",
     title: "HelixGuard",
     subtitle: "Dual-use risk screening for research proposals",
-    intro: "Screens research proposals for biosecurity and dual-use risk — before and after funding is committed.",
+    intro: "Screen research proposals, protocols and supporting documents for biosecurity and dual-use considerations before funding and throughout the project lifecycle.",
     items: [
-      "Reads proposals, protocols, and annexes in full — not just titles and abstracts",
-      "Assesses against US DURC, pandemic-potential criteria, EU dual-use regulation, and Australia Group lists",
-      "Any document naming a listed agent is always flagged for human review, regardless of model output",
-      "Flags each criterion touched with the passage that triggered it",
-      "Re-assesses each project when new reports arrive and records what changed, and why",
-      "Routes low-confidence items to human review with a drafted memo",
+      "Reads proposals, protocols and annexes in full, rather than relying only on titles and abstracts",
+      "Maps relevant content against configured criteria, including US DURC and pandemic-potential criteria, EU dual-use requirements and applicable Australia Group lists",
+      "Routes any document naming a configured listed agent for human review, regardless of the model’s overall assessment",
+      "Links each identified criterion to the evidence that triggered it",
+      "Reassesses a project when new reports arrive and records what changed and why",
+      "Routes low-confidence items to a reviewer with a draft assessment memo",
     ],
-    outcome: "Coverage can extend from a shortlist to the full portfolio. Each decision carries its own evidence, and risk is tracked over the life of the project.",
+    outcome: "Extend structured screening beyond a shortlist to a broader project portfolio, while retaining evidence for each assessment and tracking changes over time.",
+    maturity: "pilot",
   },
   {
     id: "export-control",
     idx: "RULE PACK 02",
     title: "HelixGate",
     subtitle: "Export control screening for technical content",
-    intro: "Screens technical content and intangible transfers against export control lists, recording which dated version applied.",
+    intro: "Screen technical documents and intangible transfers against configured export-control frameworks, while recording the list and version used at the time of assessment.",
     items: [
-      "Reads collaboration agreements, manuscripts, technical exchanges, and transfer packages",
-      "Assesses against EU 2021/821 Annex I and underlying regime lists",
-      "Records the list version in force at screening — defensible years later",
-      "Flags intangible transfer: the least-tooled, highest-volume part of the regulation",
+      "Reviews collaboration agreements, manuscripts, technical exchanges and transfer packages",
+      "Maps content against EU Regulation 2021/821 Annex I and configured underlying regime lists",
+      "Records the applicable list version for each assessment",
+      "Identifies content that may warrant review as an intangible technology transfer",
     ],
-    outcome: "Screening covers technical content, not only catalogued goods, and records which list version was checked against.",
+    outcome: "Support review of technical content as well as catalogued goods, with a traceable record of the list version applied.",
+    maturity: "dev",
   },
   {
     id: "pharmacovigilance",
     idx: "RULE PACK 03",
     title: "HelixSignal",
     subtitle: "Adverse event triage and narrative drafting",
-    intro: "Triages adverse event cases and drafts the narrative inside a validated environment with change control.",
+    intro: "Support adverse event case review by bringing intake information and source documents together in a controlled workflow.",
     items: [
-      "Ingests case intake from the safety database and source documents",
-      "Assesses seriousness and expectedness against reference safety information",
-      "Suggests MedDRA coding and detects duplicates with cited evidence",
-      "Drafts the narrative, writes back with e-signature and audit trail",
+      "Ingests case intake from the safety database and associated source documents",
+      "Supports assessment of seriousness and expectedness against the configured reference safety information",
+      "Suggests MedDRA coding and surfaces potential duplicates with supporting evidence",
+      "Prepares a draft case narrative for authorised review and controlled write-back where the integration and validation scope support it",
     ],
-    outcome: "Case handling time is reduced, measured against existing internal benchmarks.",
+    outcome: "Aim to reduce case-handling effort while retaining reviewer oversight, source evidence and the required change-control record.",
+    maturity: "dev",
   },
   {
     id: "csr",
     idx: "RULE PACK 04",
     title: "HelixStudy",
     subtitle: "Clinical study report consistency checking",
-    intro: "Reviews clinical study reports against ICH E3 and the protocol, flagging inconsistencies before the agency does.",
+    intro: "Review clinical study reports against the protocol, statistical analysis plan and relevant study materials to surface inconsistencies for expert review.",
     items: [
-      "Reads the full CSR, protocol, SAP, and tables as one corpus",
-      "Checks consistency between efficacy claims, statistical tables, and conclusions",
-      "Flags discrepancies in patient numbers, endpoints, dates, and AE summaries",
-      "Traces every finding to section, table, and protocol version",
+      "Reads the CSR, protocol, SAP and tables as a connected document set",
+      "Checks consistency between efficacy claims, statistical tables and conclusions",
+      "Surfaces discrepancies in patient numbers, endpoints, dates and adverse-event summaries",
+      "Traces findings to the relevant section, table and protocol version",
     ],
-    outcome: "Internal detection reduces the risk of agency deficiency letters, which typically add months to the review cycle.",
+    outcome: "Identify potential inconsistencies earlier in the internal review process, before submission.",
+    maturity: "dev",
   },
   {
     id: "submission",
     idx: "RULE PACK 05",
     title: "HelixProof",
     subtitle: "Cross-module contradiction detection for submissions",
-    intro: "Checks a regulatory submission for internal contradictions across modules before it reaches the agency.",
+    intro: "Check regulatory submissions for internal inconsistencies across eCTD modules and supporting documents.",
     items: [
-      "Reads across eCTD modules and supporting documents as one corpus",
-      "Detects contradictions in figures, claims, dates, and cross-references",
-      "Traces every finding to section and document version",
-      "Re-runs against a revision and reports what changed",
+      "Reads across eCTD modules and supporting documents as a connected corpus",
+      "Surfaces contradictions in figures, claims, dates and cross-references",
+      "Links each finding to the relevant section and document version",
+      "Re-runs checks against a revised submission and reports what changed",
     ],
-    outcome: "Pre-filing detection reduces the likelihood of contradictions reaching the reviewing authority.",
+    outcome: "Give submission teams an evidence-linked opportunity to resolve internal inconsistencies before filing.",
+    maturity: "dev",
   },
   {
     id: "capa",
     idx: "RULE PACK 06",
     title: "HelixTrace",
     subtitle: "Evidence assembly for quality investigations",
-    intro: "Assembles the evidence base for a quality investigation — on top of your existing QMS, not in place of it.",
+    intro: "Assemble relevant evidence for quality investigations alongside, not instead of, the organisation’s existing QMS.",
     items: [
-      "Pulls batch records, prior deviations, related CAPAs, and relevant SOP sections",
-      "Surfaces precedent: comparable events, conclusions, and actions taken",
-      "Proposes root causes with evidence for and against each",
-      "Drafts the rationale in your format, writes back under change control",
+      "Retrieves relevant batch records, prior deviations, related CAPAs and SOP sections",
+      "Surfaces comparable events, prior conclusions and actions as potential precedent",
+      "Proposes possible root causes with supporting and conflicting evidence",
+      "Prepares investigation rationale in the organisation’s format for review and controlled write-back where configured",
     ],
-    outcome: "Evidence assembly time is reduced. The reasoning chain remains reconstructable at inspection.",
+    outcome: "Reduce the effort involved in evidence assembly while keeping the reasoning and source trail reconstructable.",
+    maturity: "dev",
   },
   {
     id: "risk-register",
     idx: "RULE PACK 07",
     title: "HelixRisk",
-    subtitle: "Continuous risk register scoring against ICH Q9",
-    intro: "Keeps your quality risk register scored against ICH Q9, linking each risk to the controls that mitigate it.",
+    subtitle: "Continuous risk register support against ICH Q9",
+    intro: "Support ongoing review of the quality risk register by linking risks, scoring criteria and relevant controls.",
     items: [
-      "Ingests your existing risk register, SOPs, deviations, and CAPA records",
-      "Scores risks by severity, occurrence, and detectability against your own criteria",
-      "Links each risk to control measures in place and flags gaps",
-      "Triggers re-assessment when new deviations or CAPAs change the picture",
+      "Ingests the existing risk register, SOPs, deviations and CAPA records",
+      "Applies the organisation’s defined severity, occurrence and detectability criteria",
+      "Links risks to control measures and surfaces potential gaps",
+      "Triggers reassessment workflows when new deviations or CAPAs may change the risk picture",
     ],
-    outcome: "The risk register is updated when new events arrive, rather than periodically before an audit.",
+    outcome: "Help teams keep risk assessments current as relevant quality events occur, rather than relying only on periodic review.",
+    maturity: "dev",
   },
   {
     id: "literature",
     idx: "RULE PACK 08",
     title: "HelixWatch",
-    subtitle: "Continuous literature screening for safety signals",
-    intro: "Screens medical literature continuously for safety signals relevant to your marketed products.",
+    subtitle: "Continuous literature screening for product safety signals",
+    intro: "Screen configured medical literature sources for publications relevant to the safety profile of marketed products.",
     items: [
-      "Monitors PubMed, Embase, and configured sources on a defined schedule",
-      "Assesses each publication against reference safety information and product profile",
-      "Flags new signals, case reports, and class-effect findings with relevance scoring",
-      "Drafts the literature review summary for PBRER/PSUR inclusion",
+      "Monitors configured sources such as PubMed and, where licensed access and integration are arranged, Embase",
+      "Assesses publications against the configured reference safety information and product profile",
+      "Surfaces potential signals, case reports and class-effect findings with relevance indicators and linked evidence",
+      "Prepares draft literature-review summaries for qualified safety professionals to assess for PBRER/PSUR workflows",
     ],
-    outcome: "Literature monitoring becomes a continuous process with full traceability, not a periodic project.",
+    outcome: "Support a continuous, traceable literature-screening workflow rather than a periodic manual search exercise.",
+    maturity: "dev",
+  },
+];
+
+const domains = [
+  {
+    title: "Biosecurity & trade compliance",
+    desc: "Research risk, dual-use screening and export controls.",
+    ids: ["dual-use", "export-control"],
+    img: "/assets/domain-biosecurity.jpg",
+  },
+  {
+    title: "Clinical & regulatory intelligence",
+    desc: "Adverse event triage, clinical report consistency and submission checks.",
+    ids: ["pharmacovigilance", "csr", "submission"],
+    img: "/assets/domain-clinical.jpg",
+  },
+  {
+    title: "Quality & risk intelligence",
+    desc: "Quality investigation evidence and continuous risk register support.",
+    ids: ["capa", "risk-register"],
+    img: "/assets/domain-quality.jpg",
+  },
+  {
+    title: "Safety intelligence",
+    desc: "Literature screening and safety signal support.",
+    ids: ["literature"],
+    img: "/assets/domain-safety.jpg",
   },
 ];
 
@@ -131,11 +178,13 @@ export default function Product() {
       <header className="page-head">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">NeuroHelix AI</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>Document review infrastructure for regulated life sciences</h1></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>One governed intelligence engine.<br />Four domains. Eight use cases.</h1></ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede">
-              Deployed inside your cloud tenancy &mdash; private endpoints,
-              audit trail, full traceability. Use cases run on top as rule packs.
+              NeuroHelix AI accelerates regulated life-science workflows &mdash;
+              biosecurity, clinical, quality and safety. Each use case applies
+              versioned domain criteria, links findings to evidence and prepares
+              traceable assessments for authorised review.
             </p>
           </ScrollReveal>
         </div>
@@ -145,57 +194,84 @@ export default function Product() {
       <section className="plain">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Platform</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Shared pipeline, configurable rule packs</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">One pipeline. Domain-specific rules. A traceable record.</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <p className="lede">
-              One pipeline for every use case: read, map to a dated rulebook, cite the passage,
-              record the trail, route to a reviewer. Only the rules change.
+              One pipeline powers every use case: ingest, apply dated domain
+              criteria, verify evidence, record the trail and route uncertainty
+              to a reviewer.
+              The workflow stays consistent; the criteria change by use case.
             </p>
           </ScrollReveal>
           <div className="grid-3" style={{ marginTop: "var(--s4)" }}>
             <ScrollReveal>
               <div className="card">
-                <h3>Your cloud</h3>
-                <p>Runs inside your cloud tenancy. No data leaves your network. Private endpoints, network isolation.</p>
+                <h3>Private deployment</h3>
+                <p>Designed to run within the customer&rsquo;s cloud environment, using agreed network boundaries and deployment controls.</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.08}>
               <div className="card">
-                <h3>Agentic pipeline</h3>
-                <p>Multi-agent orchestration: reading, rule-mapping, citation, and routing — each step logged, each decision traceable.</p>
+                <h3>Versioned regulatory intelligence</h3>
+                <p>Each assessment records the applicable framework versions, source evidence and criteria used &mdash; fully reconstructable at any point.</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.16}>
               <div className="card">
-                <h3>Audit trail</h3>
-                <p>Every assessment records the document hash, rulebook version, findings, and reviewer decision. Immutable and re-runnable.</p>
+                <h3>Human-governed decisions</h3>
+                <p>The system prepares findings and recommendations. Authorised professionals retain decision authority, and reviewer actions are recorded.</p>
               </div>
             </ScrollReveal>
           </div>
         </div>
       </section>
 
-      {/* Rule packs */}
+      {/* Rule packs intro + domain overview */}
       <section style={{ background: "var(--dark-2)", padding: "var(--s4) 0 var(--s2)" }}>
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Rule packs</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Eight use cases on the same engine</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Eight use cases across four domains</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <p className="lede">
               Each rule pack is a configured use case &mdash; built with you,
-              inside your environment, on your documents.
+              inside your environment, on your data.
             </p>
           </ScrollReveal>
+
+          <div className="grid-2" style={{ marginTop: "var(--s4)" }}>
+            {domains.map((d, i) => (
+              <ScrollReveal key={d.title} delay={i * 0.06}>
+                <div className="domain-card">
+                  <div className="domain-card-img">
+                    <Image src={d.img} alt={d.title} width={800} height={450} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  </div>
+                  <div className="domain-card-body">
+                    <h3>{d.title}</h3>
+                    <p>{d.desc}</p>
+                    <p className="domain-card-packs">
+                      {d.ids.map((id) => products.find((p) => p.id === id)?.title).join(" · ")}
+                    </p>
+                  </div>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
         </div>
       </section>
 
-      {products.map((p) => (
+      {/* Pilot-ready rule packs — full detail */}
+      {products.filter((p) => p.maturity === "pilot").map((p) => (
         <section className="uc" id={p.id} key={p.id}>
           <div className="wrap">
             <ScrollReveal>
               <div className="uc-head"><span className="idx">{p.idx}</span></div>
             </ScrollReveal>
-            <ScrollReveal delay={0.06}><h2>{p.title}</h2></ScrollReveal>
+            <ScrollReveal delay={0.06}>
+              <h2>
+                {p.title}
+                <span className="maturity-badge pilot">Pilot-ready</span>
+              </h2>
+            </ScrollReveal>
             <ScrollReveal delay={0.08}><p className="uc-subtitle">{p.subtitle}</p></ScrollReveal>
             <ScrollReveal delay={0.1}><p className="intro">{p.intro}</p></ScrollReveal>
 
@@ -221,9 +297,31 @@ export default function Product() {
         </section>
       ))}
 
+      {/* Coming soon rule packs — compact grid */}
+      <section className="plain" style={{ background: "var(--dark-2)" }}>
+        <div className="wrap">
+          <ScrollReveal><div className="eyebrow">Coming soon</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Seven more use cases in development</h2></ScrollReveal>
+          <div className="grid-2" style={{ marginTop: "var(--s4)" }}>
+            {products.filter((p) => p.maturity === "dev").map((p, i) => (
+              <ScrollReveal key={p.id} delay={i * 0.04}>
+                <div className="card" id={p.id}>
+                  <div style={{ display: "flex", alignItems: "baseline", gap: "var(--s2)", marginBottom: "var(--s1)" }}>
+                    <span className="idx" style={{ fontSize: "0.75rem" }}>{p.idx}</span>
+                    <h3 style={{ margin: 0 }}>{p.title}</h3>
+                  </div>
+                  <p className="uc-subtitle" style={{ marginBottom: "var(--s1)" }}>{p.subtitle}</p>
+                  <p style={{ fontSize: "0.9rem", color: "var(--dark-text)" }}>{p.outcome}</p>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CTA
-        title="Start with your own documents"
-        description="Deployed inside your cloud tenancy. Baseline and success criteria agreed in writing before work begins."
+        title="Pick a use case. See the value in weeks, not months."
+        description="We review your workflow, agree success criteria in writing and deploy a pilot inside your environment."
       />
     </>
   );
