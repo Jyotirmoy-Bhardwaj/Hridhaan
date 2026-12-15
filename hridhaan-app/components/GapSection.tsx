@@ -13,8 +13,8 @@ export default function GapSection() {
     <section id="the-gap" className="band band-ink" ref={ref}>
       <div className="wrap">
         <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>Illustrative test</div></ScrollReveal>
-        <ScrollReveal delay={0.06}><h2 className="sec">What two expert reviews missed</h2></ScrollReveal>
-        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>Test run on a 247-page public document. Two human passes. Five findings left on the table.</p></ScrollReveal>
+        <ScrollReveal delay={0.06}><h2 className="sec">Findings from an internal test</h2></ScrollReveal>
+        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>Run on a 247-page public document that had been reviewed by two domain experts. The system identified five additional findings.</p></ScrollReveal>
 
         <div className="gap-hero">
           <div className="gap-side">
@@ -61,7 +61,7 @@ export default function GapSection() {
           <ScrollReveal delay={0.08}>
             <div className="gap-tile">
               <div className="gap-k">Time to signed decision</div>
-              <div className="gap-m"><s>8 hours</s> 20 <span className="u">minutes</span></div>
+              <div className="gap-m">20 <span className="u">minutes</span></div>
             </div>
           </ScrollReveal>
           <ScrollReveal delay={0.14}>

@@ -72,6 +72,7 @@ export default function Nav() {
           </div>
           <Link href="/how-it-works">How it works</Link>
           <Link href="/about">About</Link>
+          <Link href="/collaborate">Collaborate</Link>
         </div>
         <div className="nav-spacer" />
         <a className="btn" href="mailto:hello@hridhaan.ai?subject=Hridhaan%20assessment%20engagement">Book a call</a>

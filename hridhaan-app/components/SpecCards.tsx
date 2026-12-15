@@ -36,7 +36,7 @@ export default function SpecCards() {
           <div className="eyebrow">Specifications</div>
         </ScrollReveal>
         <ScrollReveal delay={0.06}>
-          <h2 className="sec">What NeuroHelix AI guarantees</h2>
+          <h2 className="sec">Design properties</h2>
         </ScrollReveal>
         <div className="spec-grid">
           {specs.map((s, i) => (

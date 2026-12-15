@@ -43,7 +43,7 @@ export default function About() {
                   of Applied Sciences, where she taught predictive analytics, machine learning,
                   and deep learning. Previously a business analyst in IT consulting, enabling
                   digital transformation across organisations in diverse verticals.
-                  She owns the evaluation sets every NeuroHelix AI rule pack is scored against.
+                  She designs the ground-truth benchmarks that measure whether NeuroHelix AI gets it right.
                 </p>
               </div>
             </div>
@@ -81,8 +81,8 @@ export default function About() {
           <ScrollReveal delay={0.1}>
             <p className="lede" style={{ maxWidth: "58ch" }}>
               We&rsquo;re looking for domain experts who want to shape how AI is used in
-              regulated life sciences &mdash; not as employees, but as advisors with
-              equity and co-authorship.
+              regulated life sciences &mdash; not as employees, but as collaborators
+              who help set the direction and share in what we build.
             </p>
           </ScrollReveal>
 
@@ -118,7 +118,7 @@ export default function About() {
 
           <ScrollReveal delay={0.3}>
             <div className="join-cta">
-              <p className="join-offer"><strong>What we offer:</strong> advisory equity, co-authorship on published benchmarks, and a seat at the table for a product entering a space with no incumbent.</p>
+              <p className="join-offer"><strong>What we offer:</strong> co-authorship on published benchmarks, meaningful input into the product roadmap, and a seat at the table for a product entering a space with no incumbent.</p>
               <a href="mailto:hello@hridhaan.ai" className="btn">Get in touch</a>
             </div>
           </ScrollReveal>

@@ -13,7 +13,7 @@ const products = [
     id: "dual-use",
     idx: "RULE PACK 01",
     title: "HelixGuard",
-    subtitle: "Weeks to flag one dual-use risk in a proposal",
+    subtitle: "Dual-use risk screening for research proposals",
     intro: "Screens research proposals for biosecurity and dual-use risk — before and after funding is committed.",
     items: [
       "Reads proposals, protocols, and annexes in full — not just titles and abstracts",
@@ -23,13 +23,13 @@ const products = [
       "Re-assesses each project when new reports arrive and records what changed, and why",
       "Routes low-confidence items to human review with a drafted memo",
     ],
-    outcome: "Coverage scales from a shortlist to the full portfolio. Every decision carries its own evidence — and risk is tracked over the life of the project, not only at approval.",
+    outcome: "Coverage can extend from a shortlist to the full portfolio. Each decision carries its own evidence, and risk is tracked over the life of the project.",
   },
   {
     id: "export-control",
     idx: "RULE PACK 02",
     title: "HelixGate",
-    subtitle: "Control lists evolve faster than manual screening",
+    subtitle: "Export control screening for technical content",
     intro: "Screens technical content and intangible transfers against export control lists, recording which dated version applied.",
     items: [
       "Reads collaboration agreements, manuscripts, technical exchanges, and transfer packages",
@@ -37,13 +37,13 @@ const products = [
       "Records the list version in force at screening — defensible years later",
       "Flags intangible transfer: the least-tooled, highest-volume part of the regulation",
     ],
-    outcome: "Compliance screens technical content, not only catalogued goods — and can prove what was checked against.",
+    outcome: "Screening covers technical content, not only catalogued goods, and records which list version was checked against.",
   },
   {
     id: "pharmacovigilance",
     idx: "RULE PACK 03",
     title: "HelixSignal",
-    subtitle: "90-day bottleneck in adverse event case processing",
+    subtitle: "Adverse event triage and narrative drafting",
     intro: "Triages adverse event cases and drafts the narrative inside a validated environment with change control.",
     items: [
       "Ingests case intake from the safety database and source documents",
@@ -51,13 +51,13 @@ const products = [
       "Suggests MedDRA coding and detects duplicates with cited evidence",
       "Drafts the narrative, writes back with e-signature and audit trail",
     ],
-    outcome: "Case handling time drops — measured against a number the organisation already tracks.",
+    outcome: "Case handling time is reduced, measured against existing internal benchmarks.",
   },
   {
     id: "csr",
     idx: "RULE PACK 04",
     title: "HelixStudy",
-    subtitle: "500-page reports reviewed by exhausted statisticians",
+    subtitle: "Clinical study report consistency checking",
     intro: "Reviews clinical study reports against ICH E3 and the protocol, flagging inconsistencies before the agency does.",
     items: [
       "Reads the full CSR, protocol, SAP, and tables as one corpus",
@@ -65,13 +65,13 @@ const products = [
       "Flags discrepancies in patient numbers, endpoints, dates, and AE summaries",
       "Traces every finding to section, table, and protocol version",
     ],
-    outcome: "Deficiencies caught internally cost days to fix, not a six-month review cycle.",
+    outcome: "Internal detection reduces the risk of agency deficiency letters, which typically add months to the review cycle.",
   },
   {
     id: "submission",
     idx: "RULE PACK 05",
     title: "HelixProof",
-    subtitle: "One contradiction buried across thousands of pages",
+    subtitle: "Cross-module contradiction detection for submissions",
     intro: "Checks a regulatory submission for internal contradictions across modules before it reaches the agency.",
     items: [
       "Reads across eCTD modules and supporting documents as one corpus",
@@ -79,13 +79,13 @@ const products = [
       "Traces every finding to section and document version",
       "Re-runs against a revision and reports what changed",
     ],
-    outcome: "Contradictions caught before filing cost days to fix, not months in a deficiency cycle.",
+    outcome: "Pre-filing detection reduces the likelihood of contradictions reaching the reviewing authority.",
   },
   {
     id: "capa",
     idx: "RULE PACK 06",
     title: "HelixTrace",
-    subtitle: "Evidence assembly takes longer than the investigation",
+    subtitle: "Evidence assembly for quality investigations",
     intro: "Assembles the evidence base for a quality investigation — on top of your existing QMS, not in place of it.",
     items: [
       "Pulls batch records, prior deviations, related CAPAs, and relevant SOP sections",
@@ -93,13 +93,13 @@ const products = [
       "Proposes root causes with evidence for and against each",
       "Drafts the rationale in your format, writes back under change control",
     ],
-    outcome: "Investigations close faster. The reasoning stays reconstructable at inspection, years later.",
+    outcome: "Evidence assembly time is reduced. The reasoning chain remains reconstructable at inspection.",
   },
   {
     id: "risk-register",
     idx: "RULE PACK 07",
     title: "HelixRisk",
-    subtitle: "Risk registers live in spreadsheets and fall out of date",
+    subtitle: "Continuous risk register scoring against ICH Q9",
     intro: "Keeps your quality risk register scored against ICH Q9, linking each risk to the controls that mitigate it.",
     items: [
       "Ingests your existing risk register, SOPs, deviations, and CAPA records",
@@ -107,13 +107,13 @@ const products = [
       "Links each risk to control measures in place and flags gaps",
       "Triggers re-assessment when new deviations or CAPAs change the picture",
     ],
-    outcome: "The risk register stays current and inspection-ready — not a spreadsheet updated the week before an audit.",
+    outcome: "The risk register is updated when new events arrive, rather than periodically before an audit.",
   },
   {
     id: "literature",
     idx: "RULE PACK 08",
     title: "HelixWatch",
-    subtitle: "New publications outpace human review capacity",
+    subtitle: "Continuous literature screening for safety signals",
     intro: "Screens medical literature continuously for safety signals relevant to your marketed products.",
     items: [
       "Monitors PubMed, Embase, and configured sources on a defined schedule",
@@ -131,10 +131,10 @@ export default function Product() {
       <header className="page-head">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">NeuroHelix AI</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>Agentic AI infrastructure for regulated life sciences</h1></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>Document review infrastructure for regulated life sciences</h1></ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede">
-              Deployed inside your Azure tenancy &mdash; private endpoints,
+              Deployed inside your cloud tenancy &mdash; private endpoints,
               audit trail, full traceability. Use cases run on top as rule packs.
             </p>
           </ScrollReveal>
@@ -145,7 +145,7 @@ export default function Product() {
       <section className="plain">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Platform</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">One engine, every use case</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Shared pipeline, configurable rule packs</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <p className="lede">
               One pipeline for every use case: read, map to a dated rulebook, cite the passage,
@@ -156,7 +156,7 @@ export default function Product() {
             <ScrollReveal>
               <div className="card">
                 <h3>Your cloud</h3>
-                <p>Runs inside your Azure tenancy. No data leaves your network. Private endpoints, network isolation. Other clouds on request.</p>
+                <p>Runs inside your cloud tenancy. No data leaves your network. Private endpoints, network isolation.</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.08}>
@@ -222,8 +222,8 @@ export default function Product() {
       ))}
 
       <CTA
-        title="See it run on your own documents"
-        description="Deployed inside your Azure tenancy. Baseline measured, success criteria agreed in writing — before work begins."
+        title="Start with your own documents"
+        description="Deployed inside your cloud tenancy. Baseline and success criteria agreed in writing before work begins."
       />
     </>
   );

@@ -19,7 +19,7 @@ export default function Home() {
               <h1>Neuro<span className="h1-accent">Helix</span> AI</h1>
             </ScrollReveal>
             <ScrollReveal delay={0.16}>
-              <p className="sub hero-desc">Agentic AI infrastructure for regulated life sciences.</p>
+              <p className="sub hero-desc">Regulatory review infrastructure powered by responsible agentic AI.</p>
             </ScrollReveal>
             <ScrollReveal delay={0.22}>
               <div className="typewriter-line"><TypeWriter /></div>
@@ -31,35 +31,45 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Trusted by */}
-      <section className="trust-strip">
-        <div className="wrap">
-          <div className="trust-label">Built with</div>
-          <div className="trust-logos">
-            <div className="trust-logo-placeholder">Microsoft Azure</div>
-            <div className="trust-logo-placeholder">University of Agder</div>
-            <div className="trust-logo-placeholder">Inland Norway University</div>
-          </div>
-        </div>
-      </section>
-
-      {/* Problem */}
+      {/* What we do */}
       <section className="problem plain">
         <div className="wrap">
-          <ScrollReveal><div className="eyebrow">The problem</div></ScrollReveal>
+          <ScrollReveal><div className="eyebrow">What we do</div></ScrollReveal>
           <ScrollReveal delay={0.06}>
             <h2 className="sec">
-              Risk assessment is slow<br />
-              <span className="sec-accent">because evidence assembly is manual.</span>
+              Secure, reliable AI products<br />
+              <span className="sec-accent">that assist regulatory reviewers.</span>
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede">
-              Experts spend days reading documents and compiling proof &mdash; not making the decision.
-              When regulations change, every past assessment needs re-checking by hand.
-              A project that was clear at approval can drift into risk years later, and nobody is watching.
+              Regulatory review in life sciences is still largely manual &mdash;
+              reviewers spend most of their time locating and compiling evidence,
+              not making the assessment itself. We change that by deploying secure AI
+              systems that assist reviewers in ensuring compliance with EU and
+              international frameworks: the EU Biotech Act, EU&nbsp;2021/821
+              dual-use regulation, 21&nbsp;CFR Part&nbsp;11, ICH&nbsp;E3, ICH&nbsp;Q9,
+              and GDPR.
             </p>
           </ScrollReveal>
+          <ScrollReveal delay={0.16}>
+            <p className="lede">
+              Each system reads the full document set, maps findings to the dated
+              rulebook, and returns cited evidence for the reviewer to accept or
+              escalate. The result is a digital transformation of the compliance
+              workflow &mdash; faster time to decision, full traceability, and a
+              reviewer who can focus on judgement rather than evidence assembly.
+            </p>
+          </ScrollReveal>
+        </div>
+      </section>
+
+      {/* Statement */}
+      <section className="statement band band-blue">
+        <div className="wrap">
+          <ScrollReveal><div className="mark">Observation</div></ScrollReveal>
+          <ScrollReveal delay={0.08}><p className="big">Language models produce reasoning. They do not produce evidence.</p></ScrollReveal>
+          <ScrollReveal delay={0.14}><p className="sub">A model cannot determine which compliance standard applied on that date, or carry a named reviewer&rsquo;s signature. The infrastructure around it can.</p></ScrollReveal>
         </div>
       </section>
 
@@ -73,7 +83,7 @@ export default function Home() {
       <section id="output" className="plain">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Output</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">A complete assessment, end to end</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">What the system produces</h2></ScrollReveal>
           <Walkthrough />
           <p className="mock-note">Illustrative example using publicly described policy criteria. No customer document is reproduced.</p>
         </div>
@@ -83,8 +93,8 @@ export default function Home() {
       <section id="architecture" className="plain" style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
           <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>Architecture</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Your documents never leave your tenant</h2></ScrollReveal>
-          <ScrollReveal delay={0.1}><p className="lede">Every input is pinned and versioned — the same document returns the same assessment, years later.</p></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Documents do not leave your tenant</h2></ScrollReveal>
+          <ScrollReveal delay={0.1}><p className="lede">Every input is pinned and versioned. The same document and rulebook version produce the same assessment on re-run.</p></ScrollReveal>
           <ScrollReveal delay={0.16}><ArchitectureDiagram /></ScrollReveal>
         </div>
       </section>
@@ -93,10 +103,10 @@ export default function Home() {
       <section id="assurance" className="plain sec-green">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Assurance</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Validated before it ships. Deployed where your data already lives.</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Evaluation method and deployment model</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <p className="lede">
-              Every rule pack is built with domain experts and scored against their labelled decisions &mdash; not ours.
+              Each rule pack is developed with domain experts and scored against their labelled decisions, not ours.
             </p>
           </ScrollReveal>
           <div className="split">
@@ -124,21 +134,12 @@ export default function Home() {
                   <li>Documents never leave your environment</li>
                   <li>You control when versions update; each assessment records which version ran</li>
                   <li>Air-gapped packages available where nothing outbound is permitted</li>
-                  <li>Runs on Azure infrastructure already in place; other clouds on request</li>
+                  <li>Runs on your existing cloud infrastructure</li>
                 </ul>
                 <p className="note-sm">Connector work and validation support are scoped and priced separately, agreed before work begins.</p>
               </div>
             </ScrollReveal>
           </div>
-        </div>
-      </section>
-
-      {/* Statement */}
-      <section className="statement band band-blue">
-        <div className="wrap">
-          <ScrollReveal><div className="mark">Why this matters</div></ScrollReveal>
-          <ScrollReveal delay={0.08}><p className="big">New models commoditise reasoning, not evidence.</p></ScrollReveal>
-          <ScrollReveal delay={0.14}><p className="sub">No model can tell you which rulebook version applied, or carry a named person&rsquo;s signature.</p></ScrollReveal>
         </div>
       </section>
 
@@ -176,8 +177,8 @@ export default function Home() {
             <ScrollReveal delay={0.06}>
               <div className="news-card">
                 <span className="news-date">Coming soon</span>
-                <h3 className="news-title">Why risk assessment fails at scale</h3>
-                <p className="news-desc">A short paper on the evidence-assembly bottleneck in regulated life sciences.</p>
+                <h3 className="news-title">The evidence-assembly bottleneck</h3>
+                <p className="news-desc">A short paper on where reviewer time goes in regulated life-science assessments.</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.12}>

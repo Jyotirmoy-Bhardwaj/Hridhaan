@@ -24,13 +24,13 @@ const pipelineSteps = [
   {
     num: "01",
     title: "Deploy",
-    line: "Your cloud. Your rules.",
-    detail: "Azure tenancy — private endpoints, zero data egress. Other clouds on request.",
+    line: "Single-tenant deployment.",
+    detail: "Your cloud tenancy — private endpoints, zero data egress.",
   },
   {
     num: "02",
     title: "Ingest",
-    line: "Every page. Every table.",
+    line: "Full document ingestion.",
     detail: "Full documents, not summaries. Thousands of pages in minutes.",
   },
   {
@@ -48,13 +48,13 @@ const pipelineSteps = [
   {
     num: "05",
     title: "Record",
-    line: "Immutable audit trail.",
-    detail: "Every decision, every version, every change — stored for the life of the project. E-signature and change control included.",
+    line: "Audit trail.",
+    detail: "Every decision, version, and change is stored for the life of the project. E-signature and change control included.",
   },
   {
     num: "06",
     title: "Comply",
-    line: "Regulation built in.",
+    line: "Regulatory alignment.",
     detail: "21 CFR Part 11, Annex 11, GDPR. Data residency enforced. No data leaves your tenancy.",
   },
 ];
@@ -65,7 +65,7 @@ export default function HowItWorks() {
       <header className="page-head">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">How it works</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>From manual review to agentic pipeline</h1></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>How the review pipeline works</h1></ScrollReveal>
           <ScrollReveal delay={0.1}><p className="lede" style={{ maxWidth: "58ch" }}>The same assessment, done differently.</p></ScrollReveal>
         </div>
       </header>
@@ -92,7 +92,7 @@ export default function HowItWorks() {
                   ))}
                   <div className="compare-verdict compare-verdict-slow">
                     <span className="compare-verdict-label">Weeks per document</span>
-                    <span className="compare-verdict-sub">One reviewer, one perspective, no audit trail</span>
+                    <span className="compare-verdict-sub">Single reviewer, limited traceability</span>
                   </div>
                 </div>
               </div>
@@ -150,7 +150,7 @@ export default function HowItWorks() {
       <section className="plain">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Deployment</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Live in four weeks, runs continuously</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Deployment timeline</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <div className="gantt">
               <div className="gantt-header">
@@ -230,8 +230,8 @@ export default function HowItWorks() {
       </section>
 
       <CTA
-        title="See it run on your own documents"
-        description="Deployed inside your environment. Baseline measured, success criteria agreed in writing — before work begins."
+        title="Start with your own documents"
+        description="Deployed inside your environment. Baseline and success criteria agreed in writing before work begins."
       />
     </>
   );
