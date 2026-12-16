@@ -29,8 +29,8 @@ const pipelineSteps = [
   {
     num: "02",
     title: "Ingest",
-    line: "Full document processing.",
-    detail: "Process the agreed document types and sources — SharePoint, Salesforce, SAP, safety databases — via standard Azure connectors; extract document structure and relevant content.",
+    line: "Files, records and data feeds.",
+    detail: "Process the agreed file types, records and sources — SharePoint, Salesforce, SAP, safety databases — via standard Azure connectors; extract structure and relevant content.",
   },
   {
     num: "03",

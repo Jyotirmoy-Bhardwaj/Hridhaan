@@ -230,14 +230,14 @@ export default function Product() {
       <section className="plain" style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Integrations</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Works where your documents live</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Works where your documents, records and data live</h2></ScrollReveal>
           <ScrollReveal delay={0.1}>
             <p className="lede">
-              Documents flow in from the systems you already run &mdash; through
-              standard Azure integration (Power Automate and Azure Data Factory
-              connectors), not custom middleware. From a single file to millions
-              of documents under continuous assessment, the same governed
-              pipeline applies.
+              PDFs, Office files, system records and data feeds flow in from
+              the systems you already run &mdash; through standard Azure
+              integration (Power Automate and Azure Data Factory connectors),
+              not custom middleware. From a single file to millions of items
+              under continuous assessment, the same governed pipeline applies.
             </p>
           </ScrollReveal>
           <ScrollReveal delay={0.14}>
