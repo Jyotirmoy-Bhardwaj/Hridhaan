@@ -226,6 +226,39 @@ export default function Product() {
         </div>
       </section>
 
+      {/* Integrations */}
+      <section className="plain" style={{ background: "var(--dark-2)" }}>
+        <div className="wrap">
+          <ScrollReveal><div className="eyebrow">Integrations</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Works where your documents live</h2></ScrollReveal>
+          <ScrollReveal delay={0.1}>
+            <p className="lede">
+              Documents flow in from the systems you already run &mdash; through
+              standard Azure integration (Power Automate and Azure Data Factory
+              connectors), not custom middleware. From a single file to millions
+              of documents under continuous assessment, the same governed
+              pipeline applies.
+            </p>
+          </ScrollReveal>
+          <ScrollReveal delay={0.14}>
+            <div className="integration-row">
+              <span className="integration-chip">SharePoint</span>
+              <span className="integration-chip">Salesforce</span>
+              <span className="integration-chip">SAP</span>
+              <span className="integration-chip">Safety databases</span>
+              <span className="integration-chip">QMS</span>
+              <span className="integration-chip">PubMed &amp; literature sources</span>
+              <span className="integration-chip">Azure Blob &amp; file shares</span>
+            </div>
+          </ScrollReveal>
+          <ScrollReveal delay={0.18}>
+            <p className="note-sm" style={{ marginTop: "var(--s3)" }}>
+              Connectors are scoped and configured per deployment, inside your tenant.
+            </p>
+          </ScrollReveal>
+        </div>
+      </section>
+
       {/* Rule packs intro + domain overview */}
       <section style={{ background: "var(--dark-2)", padding: "var(--s4) 0 var(--s2)" }}>
         <div className="wrap">
