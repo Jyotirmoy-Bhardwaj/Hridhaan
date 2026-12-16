@@ -297,11 +297,11 @@ export default function Product() {
         </section>
       ))}
 
-      {/* Coming soon rule packs — compact grid */}
+      {/* Additional rule packs — compact grid */}
       <section className="plain" style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
-          <ScrollReveal><div className="eyebrow">Coming soon</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Seven more use cases in development</h2></ScrollReveal>
+          <ScrollReveal><div className="eyebrow">More use cases</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Seven more use cases on the same engine &mdash; built with pilot partners</h2></ScrollReveal>
           <div className="grid-2" style={{ marginTop: "var(--s4)" }}>
             {products.filter((p) => p.maturity === "dev").map((p, i) => (
               <ScrollReveal key={p.id} delay={i * 0.04}>
