@@ -25,7 +25,7 @@ export default function Home() {
             </ScrollReveal>
             <ScrollReveal delay={0.22}>
               <p className="hero-desc2">
-                HelixGuard reviews complex documents and records, surfaces
+                HelixGuard reviews complex workflows and records, surfaces
                 potential risks and prepares evidence-backed assessments for
                 expert review.
               </p>
