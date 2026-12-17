@@ -4,7 +4,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 export const metadata: Metadata = {
   title: "Collaborate",
   description:
-    "Propose a collaboration with Hridhaan.ai — AI-powered compliance infrastructure for regulated life sciences.",
+    "Collaborate with Hridhaan.ai — we build agentic AI systems for regulated life sciences and deliver them with partners: agent orchestration, rule-pack authoring, domain benchmarks and evaluation.",
 };
 
 export default function Collaborate() {
@@ -18,11 +18,13 @@ export default function Collaborate() {
           </ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede" style={{ maxWidth: "56ch" }}>
-              We collaborate with life-science organisations, research groups,
-              domain experts and institutions that want to test a practical
-              approach to evidence-intensive compliance workflows. Together, we
-              define the problem, agree the evaluation criteria and validate the
-              workflow using representative data.
+              Hridhaan.ai builds agentic AI systems for regulated life sciences
+              &mdash; governed multi-agent pipelines that produce evidence-linked
+              outputs under human sign-off &mdash; and we deliver them with
+              partners. Collaborators work with us on agent orchestration,
+              rule-pack authoring, domain benchmarks and evaluation. We look for
+              people and organisations who bring deep domain knowledge, a real
+              compliance workflow or engineering strength in one of these areas.
             </p>
           </ScrollReveal>
           <ScrollReveal delay={0.18}>

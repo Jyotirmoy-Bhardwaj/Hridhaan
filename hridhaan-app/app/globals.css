@@ -268,6 +268,7 @@ button.cite:hover{background:rgba(77,123,255,.15);border-color:var(--accent-br)}
 footer{padding:var(--s8) 0 var(--s7);border-top:1px solid var(--dark-rule);background:var(--dark-2)}
 footer .foot-top{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-bottom:34px} footer .foot-top .brand{font-size:var(--t-sm)}
 footer .foot-cta{display:flex;gap:10px;flex-wrap:wrap}
+footer .foot-company{font-size:var(--t-sm);color:var(--dark-text-2);max-width:52ch;margin:-10px 0 34px}
 footer .foot-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 24px;padding-bottom:38px}
 footer .foot-cols h4{font-family:var(--sans);font-weight:500;font-size:var(--t-xs);letter-spacing:.16em;text-transform:uppercase;color:var(--dark-text-2);margin-bottom:14px}
 footer .foot-cols ul{list-style:none;margin:0;padding:0} footer .foot-cols li{margin-bottom:9px} footer .foot-cols a{font-size:var(--t-sm);color:var(--dark-text)} footer .foot-cols a:hover{color:var(--accent-br);text-decoration:none}

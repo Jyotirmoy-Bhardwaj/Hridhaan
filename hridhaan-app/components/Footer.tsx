@@ -12,6 +12,11 @@ export default function Footer() {
           </div>
         </div>
 
+        <p className="foot-company">
+          Hridhaan.ai is a Norway-based company building agentic AI
+          infrastructure for regulated life sciences.
+        </p>
+
         <div className="foot-cols">
           <div>
             <h4>Platform</h4>
