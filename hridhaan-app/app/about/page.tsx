@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import ScrollReveal from "@/components/ui/ScrollReveal";
+import NorwayBand from "@/components/NorwayBand";
 
 export const metadata: Metadata = {
   title: "About",
@@ -88,22 +89,7 @@ export default function About() {
       </section>
 
       {/* Based in Norway */}
-      <section className="norway-band">
-        <div className="band-bg" aria-hidden="true" />
-        <div className="band-overlay" aria-hidden="true" />
-        <div className="wrap">
-          <ScrollReveal><div className="eyebrow">Based in Norway</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Built in Norway. Designed for Europe and beyond.</h2></ScrollReveal>
-          <ScrollReveal delay={0.1}>
-            <p className="lede">
-              European data-protection expectations and deployment boundaries are
-              part of our design assumptions, not an afterthought. We work with
-              partners across Europe and internationally where the regulatory
-              context fits.
-            </p>
-          </ScrollReveal>
-        </div>
-      </section>
+      <NorwayBand />
 
       {/* Work with us */}
       <section style={{ background: "var(--dark-2)" }}>
