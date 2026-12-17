@@ -5,7 +5,7 @@ import CTA from "@/components/CTA";
 export const metadata: Metadata = {
   title: "Trust & Governance",
   description:
-    "Enterprise security, validation, auditability and human oversight in the NeuroHelix AI platform.",
+    "Enterprise security, validation, auditability and human oversight in the HelixGuard platform.",
 };
 
 const areas = [
@@ -94,7 +94,7 @@ export default function Trust() {
           </ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede" style={{ maxWidth: "56ch" }}>
-              NeuroHelix AI is designed for deployment in regulated environments
+              HelixGuard is designed for deployment in regulated environments
               where data boundaries, controlled changes, traceability and
               accountable review matter. The exact controls available depend on
               the agreed architecture, customer environment and intended use.

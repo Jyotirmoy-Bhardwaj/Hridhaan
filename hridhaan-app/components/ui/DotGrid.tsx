@@ -10,14 +10,14 @@ const REGION_DETECT_RADIUS = 80;
 const SHUFFLE_ORDER = [0, 7, 3, 10, 1, 8, 5, 12, 2, 9, 6, 13, 4, 11];
 
 const SECTORS = [
-  { name: "Agentic Infrastructure", desc: "Orchestrating multi-agent pipelines for regulated work" },
+  { name: "Governed Pipelines", desc: "Orchestrating multi-step AI pipelines for regulated work" },
   { name: "Dual-Use Screening", desc: "Weeks to flag biosecurity risk in a single proposal" },
   { name: "Safety Signal Detection", desc: "Buried in noise across millions of data points" },
   { name: "Adverse Event Triage", desc: "Manual case processing creates a 90-day bottleneck" },
   { name: "Regulatory Submissions", desc: "Cross-checking thousands of pages for one contradiction" },
   { name: "Clinical Data Review", desc: "Statistical reviewers overwhelmed by volume" },
   { name: "Quality & CAPA", desc: "Evidence assembly takes longer than the investigation" },
-  { name: "AI Agents", desc: "Domain-trained agents that read, reason and cite like reviewers" },
+  { name: "AI Reviewer Support", desc: "Domain-trained AI that reads, reasons and cites like reviewers" },
   { name: "Literature Monitoring", desc: "New publications outpace human review capacity" },
   { name: "Export Control", desc: "Evolving control lists vs. static screening processes" },
   { name: "Labeling Compliance", desc: "Label updates lag months behind new safety data" },

@@ -105,7 +105,7 @@ export default function HowItWorks() {
             {/* After column */}
             <ScrollReveal delay={0.12}>
               <div className="compare-col compare-after">
-                <div className="compare-label compare-label-ai">With NeuroHelix AI</div>
+                <div className="compare-label compare-label-ai">With HelixGuard</div>
                 <div className="compare-steps">
                   {aiSteps.map((s, i) => (
                     <div key={i} className="compare-step compare-step-ai">
@@ -134,6 +134,13 @@ export default function HowItWorks() {
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">The pipeline</div></ScrollReveal>
           <ScrollReveal delay={0.06}><h2 className="sec">Six stages, one governed deployment</h2></ScrollReveal>
+          <ScrollReveal delay={0.1}>
+            <p className="lede">
+              Under the hood, HelixGuard runs agentic pipelines &mdash; AI steps
+              that read, assess and prepare work &mdash; governed so that people
+              hold sign-off authority at every decision point.
+            </p>
+          </ScrollReveal>
 
           <div className="pipeline-grid">
             {pipelineSteps.map((s, i) => (

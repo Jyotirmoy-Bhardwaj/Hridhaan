@@ -24,14 +24,14 @@ export default function Footer() {
           <div>
             <h4>Rule packs</h4>
             <ul>
-              <li><Link href="/product#dual-use">HelixGuard</Link></li>
-              <li><Link href="/product#export-control">HelixGate</Link></li>
-              <li><Link href="/product#pharmacovigilance">HelixSignal</Link></li>
-              <li><Link href="/product#csr">HelixStudy</Link></li>
-              <li><Link href="/product#submission">HelixProof</Link></li>
-              <li><Link href="/product#capa">HelixTrace</Link></li>
-              <li><Link href="/product#risk-register">HelixRisk</Link></li>
-              <li><Link href="/product#literature">HelixWatch</Link></li>
+              <li><Link href="/product#dual-use">Dual-use screening</Link></li>
+              <li><Link href="/product#export-control">Export-control screening</Link></li>
+              <li><Link href="/product#pharmacovigilance">Adverse-event triage</Link></li>
+              <li><Link href="/product#csr">CSR consistency checks</Link></li>
+              <li><Link href="/product#submission">Submission checks</Link></li>
+              <li><Link href="/product#capa">Quality-investigation review</Link></li>
+              <li><Link href="/product#risk-register">Risk-register support</Link></li>
+              <li><Link href="/product#literature">Literature screening</Link></li>
             </ul>
           </div>
           <div>

@@ -6,7 +6,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "HridhaanAI Systems builds evidence-grade AI for regulated decisions.",
+    "Hridhaan.ai is a Norway-based AI company building agentic AI infrastructure for regulated life sciences. HelixGuard is its first platform.",
 };
 
 export default function About() {
@@ -18,10 +18,11 @@ export default function About() {
           <ScrollReveal delay={0.06}><h1>Building evidence-grade AI for regulated decisions</h1></ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede" style={{ maxWidth: "58ch" }}>
-              Hridhaan.ai is a Norway-based AI company building NeuroHelix AI &mdash;
-              an intelligence engine for regulated life-science workflows. We bring
-              together research rigour, applied AI engineering and a focus on the
-              realities of compliance, traceability and human oversight.
+              Hridhaan.ai is a Norway-based AI company building agentic AI
+              infrastructure for regulated life sciences. HelixGuard, our first
+              platform, applies that infrastructure to regulated workflows. We
+              bring together research rigour, applied AI engineering and a focus
+              on the realities of compliance, traceability and human oversight.
             </p>
           </ScrollReveal>
         </div>
@@ -52,7 +53,7 @@ export default function About() {
                   at Inland Norway University of Applied Sciences, where she taught predictive
                   analytics, machine learning and deep learning. Her earlier experience includes
                   business analysis and IT consulting across organisational and industry settings.
-                  At NeuroHelix AI, she leads the design of ground-truth benchmarks and evaluation
+                  At Hridhaan.ai, she leads the design of ground-truth benchmarks and evaluation
                   methods used to assess system performance against expert-labelled decisions.
                 </p>
               </div>
@@ -74,7 +75,7 @@ export default function About() {
                 <p>
                   Dhananjay holds a PhD in Artificial Intelligence from the University of Agder.
                   He has worked as an agentic AI architect at a Fortune 500 company, delivering
-                  AI use cases across life sciences, energy and utilities. At NeuroHelix AI,
+                  AI use cases across life sciences, energy and utilities. At Hridhaan.ai,
                   he leads the platform architecture and engineering that support the configurable
                   rule packs.
                 </p>

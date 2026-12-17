@@ -16,7 +16,8 @@ export default function Home() {
         <div className="wrap hero-wrap">
           <div className="hero-text">
             <ScrollReveal delay={0.1}>
-              <h1>Neuro<span className="h1-accent">Helix</span> AI</h1>
+              <h1>Helix<span className="h1-accent">Guard</span></h1>
+              <p className="hero-byline">by Hridhaan.ai</p>
             </ScrollReveal>
             <ScrollReveal delay={0.16}>
               <p className="sub hero-desc">Intelligence you can trace. Decisions you can defend.</p>
@@ -79,13 +80,13 @@ export default function Home() {
           <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>The solution</div></ScrollReveal>
           <ScrollReveal delay={0.06}>
             <h2 className="sec">
-              One governed intelligence engine.<br />
+              One governed platform.<br />
               <span className="sec-accent">Multiple regulated workflows.</span>
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede">
-              NeuroHelix AI accelerates regulated workflows &mdash; from
+              HelixGuard accelerates regulated workflows &mdash; from
               biosecurity screening and clinical trials to pharmacovigilance
               and quality investigations. A single pipeline applies
               domain-specific rule packs (versioned sets of criteria configured
@@ -146,7 +147,7 @@ export default function Home() {
       <section className="statement band band-blue">
         <div className="wrap">
           <ScrollReveal><p className="big">Ask a language model twice, and you get two different answers.</p></ScrollReveal>
-          <ScrollReveal delay={0.08}><p className="sub">NeuroHelix AI returns the same evidence-linked assessment &mdash; run after run, with the trail to prove it.</p></ScrollReveal>
+          <ScrollReveal delay={0.08}><p className="sub">HelixGuard returns the same evidence-linked assessment &mdash; run after run, with the trail to prove it.</p></ScrollReveal>
         </div>
       </section>
 

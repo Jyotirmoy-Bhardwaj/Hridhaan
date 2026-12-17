@@ -7,29 +7,29 @@ const domains = [
   {
     domain: "Biosecurity & trade compliance",
     items: [
-      { href: "/product#dual-use", icon: "shield", title: "HelixGuard", desc: "Dual-use risk screening" },
-      { href: "/product#export-control", icon: "export", title: "HelixGate", desc: "Export control screening" },
+      { href: "/product#dual-use", icon: "shield", title: "Dual-use screening", desc: "Research proposals & protocols" },
+      { href: "/product#export-control", icon: "export", title: "Export-control screening", desc: "Technical content & transfers" },
     ],
   },
   {
     domain: "Clinical & regulatory",
     items: [
-      { href: "/product#pharmacovigilance", icon: "pulse", title: "HelixSignal", desc: "Adverse event triage" },
-      { href: "/product#csr", icon: "docs", title: "HelixStudy", desc: "Clinical study reports" },
-      { href: "/product#submission", icon: "clip", title: "HelixProof", desc: "Submission checks" },
+      { href: "/product#pharmacovigilance", icon: "pulse", title: "Adverse-event triage", desc: "Case review & narrative drafting" },
+      { href: "/product#csr", icon: "docs", title: "CSR consistency checks", desc: "Clinical study reports" },
+      { href: "/product#submission", icon: "clip", title: "Submission checks", desc: "Cross-module contradiction detection" },
     ],
   },
   {
     domain: "Quality & risk",
     items: [
-      { href: "/product#capa", icon: "clip", title: "HelixTrace", desc: "Investigation evidence" },
-      { href: "/product#risk-register", icon: "clip", title: "HelixRisk", desc: "Continuous risk register support" },
+      { href: "/product#capa", icon: "clip", title: "Quality-investigation review", desc: "Evidence assembly for investigations" },
+      { href: "/product#risk-register", icon: "clip", title: "Risk-register support", desc: "Continuous review against ICH Q9" },
     ],
   },
   {
     domain: "Safety",
     items: [
-      { href: "/product#literature", icon: "pulse", title: "HelixWatch", desc: "Literature screening" },
+      { href: "/product#literature", icon: "pulse", title: "Literature screening", desc: "Product safety signals" },
     ],
   },
 ];

@@ -6,7 +6,7 @@ import CTA from "@/components/CTA";
 export const metadata: Metadata = {
   title: "Product",
   description:
-    "NeuroHelix AI: eight rule packs on one engine — biosecurity screening, export control, pharmacovigilance, clinical study reports, regulatory submissions, quality investigations, risk registers, and literature monitoring.",
+    "HelixGuard: eight rule packs on one platform — biosecurity screening, export control, pharmacovigilance, clinical study reports, regulatory submissions, quality investigations, risk registers, and literature monitoring.",
 };
 
 type RulePack = {
@@ -24,7 +24,7 @@ const products: RulePack[] = [
   {
     id: "dual-use",
     idx: "RULE PACK 01",
-    title: "HelixGuard",
+    title: "Dual-use screening",
     subtitle: "Dual-use risk screening for research proposals",
     intro: "Screen research proposals, protocols and supporting documents for biosecurity and dual-use considerations before funding and throughout the project lifecycle.",
     items: [
@@ -41,7 +41,7 @@ const products: RulePack[] = [
   {
     id: "export-control",
     idx: "RULE PACK 02",
-    title: "HelixGate",
+    title: "Export-control screening",
     subtitle: "Export control screening for technical content",
     intro: "Screen technical documents and intangible transfers against configured export-control frameworks, while recording the list and version used at the time of assessment.",
     items: [
@@ -56,7 +56,7 @@ const products: RulePack[] = [
   {
     id: "pharmacovigilance",
     idx: "RULE PACK 03",
-    title: "HelixSignal",
+    title: "Adverse-event triage",
     subtitle: "Adverse event triage and narrative drafting",
     intro: "Support adverse event case review by bringing intake information and source documents together in a controlled workflow.",
     items: [
@@ -71,7 +71,7 @@ const products: RulePack[] = [
   {
     id: "csr",
     idx: "RULE PACK 04",
-    title: "HelixStudy",
+    title: "CSR consistency checks",
     subtitle: "Clinical study report consistency checking",
     intro: "Review clinical study reports against the protocol, statistical analysis plan and relevant study materials to surface inconsistencies for expert review.",
     items: [
@@ -86,7 +86,7 @@ const products: RulePack[] = [
   {
     id: "submission",
     idx: "RULE PACK 05",
-    title: "HelixProof",
+    title: "Submission checks",
     subtitle: "Cross-module contradiction detection for submissions",
     intro: "Check regulatory submissions for internal inconsistencies across eCTD modules and supporting documents.",
     items: [
@@ -101,7 +101,7 @@ const products: RulePack[] = [
   {
     id: "capa",
     idx: "RULE PACK 06",
-    title: "HelixTrace",
+    title: "Quality-investigation review",
     subtitle: "Evidence assembly for quality investigations",
     intro: "Assemble relevant evidence for quality investigations alongside, not instead of, the organisation’s existing QMS.",
     items: [
@@ -116,7 +116,7 @@ const products: RulePack[] = [
   {
     id: "risk-register",
     idx: "RULE PACK 07",
-    title: "HelixRisk",
+    title: "Risk-register support",
     subtitle: "Continuous risk register support against ICH Q9",
     intro: "Support ongoing review of the quality risk register by linking risks, scoring criteria and relevant controls.",
     items: [
@@ -131,7 +131,7 @@ const products: RulePack[] = [
   {
     id: "literature",
     idx: "RULE PACK 08",
-    title: "HelixWatch",
+    title: "Literature screening",
     subtitle: "Continuous literature screening for product safety signals",
     intro: "Screen configured medical literature sources for publications relevant to the safety profile of marketed products.",
     items: [
@@ -177,11 +177,11 @@ export default function Product() {
     <>
       <header className="page-head">
         <div className="wrap">
-          <ScrollReveal><div className="eyebrow">NeuroHelix AI</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>One governed intelligence engine.<br />Four domains. Eight use cases.</h1></ScrollReveal>
+          <ScrollReveal><div className="eyebrow">HelixGuard</div></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>One governed platform.<br />Four domains. Eight use cases.</h1></ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede">
-              NeuroHelix AI accelerates regulated life-science workflows &mdash;
+              HelixGuard accelerates regulated life-science workflows &mdash;
               biosecurity, clinical, quality and safety. Each use case applies
               versioned domain criteria, links findings to evidence and prepares
               traceable assessments for authorised review.
@@ -334,7 +334,7 @@ export default function Product() {
       <section className="plain" style={{ background: "var(--dark-2)" }}>
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">More use cases</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h2 className="sec">Seven more use cases on the same engine &mdash; built with pilot partners</h2></ScrollReveal>
+          <ScrollReveal delay={0.06}><h2 className="sec">Seven more use cases on the same platform &mdash; built with pilot partners</h2></ScrollReveal>
           <div className="grid-2" style={{ marginTop: "var(--s4)" }}>
             {products.filter((p) => p.maturity === "dev").map((p, i) => (
               <ScrollReveal key={p.id} delay={i * 0.04}>

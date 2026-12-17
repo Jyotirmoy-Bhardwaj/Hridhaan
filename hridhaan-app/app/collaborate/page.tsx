@@ -55,7 +55,7 @@ export default function Collaborate() {
                   <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="6" y="6" width="36" height="36" rx="4" /><path d="M6 18h36" /><path d="M18 18v24" /></svg>
                 </div>
                 <h3>Shared AI infrastructure</h3>
-                <p>A shared AI engine that accelerates regulated workflows across multiple life-science domains.</p>
+                <p>A shared AI platform that accelerates regulated workflows across multiple life-science domains.</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.14}>
