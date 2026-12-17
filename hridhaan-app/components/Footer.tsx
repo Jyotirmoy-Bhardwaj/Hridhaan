@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
 
         <div className="foot-legal">
-          <span>&copy; 2026 Hridhaan.ai</span>
+          <span>&copy; 2026 Hridhaan AS &middot; Org.nr. 939 108 882 &middot; Norway</span>
           <span className="set">
             <span>DPA and sub-processor list available on request</span>
             <Link href="/">hridhaan.ai</Link>
