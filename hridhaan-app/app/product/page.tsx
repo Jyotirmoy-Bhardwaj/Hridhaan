@@ -304,7 +304,7 @@ export default function Product() {
             <ScrollReveal delay={0.06}>
               <h2>
                 {p.title}
-                <span className="maturity-badge pilot">Pilot-ready</span>
+                <span className="maturity-badge pilot">Production-grade</span>
               </h2>
             </ScrollReveal>
             <ScrollReveal delay={0.08}><p className="uc-subtitle">{p.subtitle}</p></ScrollReveal>
