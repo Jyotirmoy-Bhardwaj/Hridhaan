@@ -8,7 +8,7 @@ const PHRASES = [
   "Findings manual review misses.",
   "Nothing cleared silently.",
   "Same assessment, every run.",
-  "Audit-ready from day one.",
+  "An audit trail from day one.",
 ];
 
 const TYPE_SPEED = 55;

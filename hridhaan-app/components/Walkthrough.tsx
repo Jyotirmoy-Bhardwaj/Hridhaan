@@ -105,7 +105,7 @@ export default function Walkthrough() {
             <div className="ex-body">
               <dl className="kv">
                 <div><dt>File</dt><dd>proposal.pdf &middot; 34 pages</dd></div>
-                <div><dt>Rule pack</dt><dd>Biosecurity Screening</dd></div>
+                <div><dt>Rule pack</dt><dd>Dual-use screening</dd></div>
                 <div><dt>Version</dt><dd><span className="cite">v1.4.2</span> dated &middot; signed &middot; pinned</dd></div>
                 <div><dt>Runs in</dt><dd>Your tenant</dd></div>
               </dl>

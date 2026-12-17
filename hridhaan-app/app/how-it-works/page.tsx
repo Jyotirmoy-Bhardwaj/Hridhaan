@@ -119,7 +119,7 @@ export default function HowItWorks() {
                     </div>
                   ))}
                   <div className="compare-verdict compare-verdict-fast">
-                    <span className="compare-verdict-label">Evidence-linked assessment</span>
+                    <span className="compare-verdict-label">Minutes per document</span>
                     <span className="compare-verdict-sub">Every finding cited, uncertainty escalated, versions recorded</span>
                   </div>
                 </div>

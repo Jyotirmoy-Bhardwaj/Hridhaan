@@ -14,7 +14,7 @@ export default function GapSection() {
       <div className="wrap">
         <ScrollReveal><div className="eyebrow" style={{ "--sec": "var(--blue-br)" } as React.CSSProperties}>Illustrative test</div></ScrollReveal>
         <ScrollReveal delay={0.06}><h2 className="sec">A 247-page document. Seven findings prepared for expert review.</h2></ScrollReveal>
-        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>In an internal test using a public document previously reviewed by two domain experts, the system surfaced five additional findings for consideration. The assessment package included source evidence and a review record.</p></ScrollReveal>
+        <ScrollReveal delay={0.1}><p className="lede" style={{ color: "var(--dark-text)" }}>In an internal illustrative test on a public 247-page document, two domain experts had previously identified two findings. HelixGuard identified seven, including five additional items for expert consideration &mdash; each with source evidence and a review record.</p></ScrollReveal>
 
         <div className="gap-hero">
           <div className="gap-side">

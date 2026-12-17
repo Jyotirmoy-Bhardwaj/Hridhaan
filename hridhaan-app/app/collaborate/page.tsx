@@ -14,7 +14,7 @@ export default function Collaborate() {
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">Work with us</div></ScrollReveal>
           <ScrollReveal delay={0.06}>
-            <h1>Collaboration proposals</h1>
+            <h1>Work with us to solve real challenges in regulated life sciences</h1>
           </ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede" style={{ maxWidth: "56ch" }}>

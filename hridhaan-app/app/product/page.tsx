@@ -57,7 +57,7 @@ const products: RulePack[] = [
     id: "pharmacovigilance",
     idx: "RULE PACK 03",
     title: "Adverse-event triage",
-    subtitle: "Adverse event triage and narrative drafting",
+    subtitle: "Adverse-event triage and narrative drafting",
     intro: "Support adverse event case review by bringing intake information and source documents together in a controlled workflow.",
     items: [
       "Ingests case intake from the safety database and associated source documents",
@@ -154,7 +154,7 @@ const domains = [
   },
   {
     title: "Clinical & regulatory intelligence",
-    desc: "Adverse event triage, clinical report consistency and submission checks.",
+    desc: "Adverse-event triage, clinical report consistency and submission checks.",
     ids: ["pharmacovigilance", "csr", "submission"],
     img: "/assets/domain-clinical.jpg",
   },
@@ -181,10 +181,12 @@ export default function Product() {
           <ScrollReveal delay={0.06}><h1>One governed platform.<br />Four domains. Eight use cases.</h1></ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede">
-              HelixGuard accelerates regulated life-science workflows &mdash;
-              biosecurity, clinical, quality and safety. Each use case applies
-              versioned domain criteria, links findings to evidence and prepares
-              traceable assessments for authorised review.
+              HelixGuard brings eight regulated workflows together on one
+              platform. From biosecurity screening to clinical reviews and
+              quality investigations, it helps teams identify relevant findings,
+              check supporting evidence and prepare assessments for authorised
+              reviewers. Each use case follows defined, version-controlled
+              criteria.
             </p>
           </ScrollReveal>
         </div>

@@ -15,14 +15,16 @@ export default function About() {
       <header className="page-head">
         <div className="wrap">
           <ScrollReveal><div className="eyebrow">About</div></ScrollReveal>
-          <ScrollReveal delay={0.06}><h1>Building evidence-grade AI for regulated decisions</h1></ScrollReveal>
+          <ScrollReveal delay={0.06}><h1>Building AI that regulated teams can examine and trust</h1></ScrollReveal>
           <ScrollReveal delay={0.12}>
             <p className="lede" style={{ maxWidth: "58ch" }}>
-              Hridhaan.ai is a Norway-based AI company building agentic AI
-              infrastructure for regulated life sciences. HelixGuard, our first
-              platform, applies that infrastructure to regulated workflows. We
-              bring together research rigour, applied AI engineering and a focus
-              on the realities of compliance, traceability and human oversight.
+              Hridhaan.ai is a Norway-based company building agentic AI
+              infrastructure for regulated life sciences. Our first platform,
+              HelixGuard, helps organisations review complex information,
+              identify potential risks and prepare assessments supported by
+              traceable evidence. We combine AI engineering, research-led
+              evaluation and an understanding of the controls required in
+              regulated environments.
             </p>
           </ScrollReveal>
         </div>

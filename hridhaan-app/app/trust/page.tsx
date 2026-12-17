@@ -46,7 +46,7 @@ const areas = [
     items: [
       "Document hashes captured at ingestion",
       "Findings linked to source evidence",
-      "Assessment version, rulebook version and reviewer action stored together",
+      "Assessment version, rule-pack version and reviewer action stored together",
     ],
   },
   {

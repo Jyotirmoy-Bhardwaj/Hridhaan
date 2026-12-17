@@ -23,6 +23,13 @@ export default function Home() {
             <ScrollReveal delay={0.16}>
               <p className="sub hero-desc">Intelligence you can trace. Decisions you can defend.</p>
             </ScrollReveal>
+            <ScrollReveal delay={0.22}>
+              <p className="hero-desc2">
+                HelixGuard reviews complex documents and records, surfaces
+                potential risks and prepares evidence-backed assessments for
+                expert review.
+              </p>
+            </ScrollReveal>
             <ScrollReveal delay={0.28}>
               <div className="hero-proof">
                 <span className="proof-label">Private deployment</span>
@@ -115,7 +122,7 @@ export default function Home() {
                 <img src="/assets/domain-clinical.jpg" alt="Clinical & regulatory intelligence" loading="lazy" />
                 <div className="domain-mini-body">
                   <h3>Clinical &amp; regulatory</h3>
-                  <p>Adverse event triage, report consistency, submission checks.</p>
+                  <p>Adverse-event triage, report consistency, submission checks.</p>
                 </div>
               </Link>
             </ScrollReveal>
