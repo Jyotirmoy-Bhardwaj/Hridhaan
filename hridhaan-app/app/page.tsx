@@ -13,6 +13,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="hero-c plain">
+        <div className="hero-bg" aria-hidden="true"><DotGrid /></div>
         <div className="wrap hero-wrap">
           <div className="hero-text">
             <ScrollReveal delay={0.1}>
@@ -40,9 +41,6 @@ export default function Home() {
                 <Link href="/product" className="btn lg ghost">Explore the platform</Link>
               </div>
             </ScrollReveal>
-          </div>
-          <div className="hero-symbol">
-            <DotGrid />
           </div>
         </div>
       </section>
