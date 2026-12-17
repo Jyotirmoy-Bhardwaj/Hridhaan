@@ -3,7 +3,7 @@
 import { useEffect, useRef, useCallback } from "react";
 
 const SPACING = 42;
-const GLOW_RADIUS = 190;
+const GLOW_RADIUS = 230;
 const LINE_DIST = 72;
 const LINE_DIST_SQ = LINE_DIST * LINE_DIST;
 
@@ -84,7 +84,7 @@ export default function DotGrid() {
         const ex = (x - qx) / qrx;
         const ey = (y - qy) / qry;
         const eDist = ex * ex + ey * ey;
-        const damp = eDist < 1 ? 0.25 + 0.75 * eDist : 1;
+        const damp = eDist < 1 ? 0.35 + 0.65 * eDist : 1;
 
         const [cr, cg, cb] = PALETTE[Math.floor(rnd * PALETTE.length) % PALETTE.length];
 
@@ -93,7 +93,7 @@ export default function DotGrid() {
         else if (rnd3 > 0.88) dotR = 2.5 + rnd * 1.5;
         else dotR = 1.2 + rnd * 1.2;
 
-        const alpha = (0.05 + rnd2 * 0.1) * damp;
+        const alpha = (0.12 + rnd2 * 0.16) * damp;
 
         dots.push({ x, y, r: dotR, cr, cg, cb, alpha, phase: rnd * Math.PI * 2 });
       }
@@ -131,10 +131,10 @@ export default function DotGrid() {
       const dots = dotsRef.current;
 
       // Two slow roaming energy points (Lissajous paths).
-      const p1x = w * (0.5 + 0.44 * Math.sin(t * 0.11));
-      const p1y = h * (0.5 + 0.42 * Math.sin(t * 0.17 + 1.7));
-      const p2x = w * (0.5 + 0.46 * Math.sin(t * 0.13 + 3.1));
-      const p2y = h * (0.5 + 0.4 * Math.sin(t * 0.09 + 0.6));
+      const p1x = w * (0.5 + 0.44 * Math.sin(t * 0.3));
+      const p1y = h * (0.5 + 0.42 * Math.sin(t * 0.46 + 1.7));
+      const p2x = w * (0.5 + 0.46 * Math.sin(t * 0.37 + 3.1));
+      const p2y = h * (0.5 + 0.4 * Math.sin(t * 0.26 + 0.6));
 
       // Collect dots near either roaming point for lines + brightening.
       const near: { d: Dot; boost: number }[] = [];
@@ -161,7 +161,7 @@ export default function DotGrid() {
           const dy = a.d.y - b.d.y;
           const d2 = dx * dx + dy * dy;
           if (d2 < LINE_DIST_SQ) {
-            const lineAlpha = (1 - d2 / LINE_DIST_SQ) * 0.1 * Math.min(a.boost, b.boost);
+            const lineAlpha = (1 - d2 / LINE_DIST_SQ) * 0.2 * Math.min(a.boost, b.boost);
             ctx.beginPath();
             ctx.moveTo(a.d.x, a.d.y);
             ctx.lineTo(b.d.x, b.d.y);
@@ -174,7 +174,7 @@ export default function DotGrid() {
       // Dots: gentle twinkle + brightening near the roaming points.
       for (let i = 0; i < dots.length; i++) {
         const d = dots[i];
-        const twinkle = 0.8 + 0.2 * Math.sin(t * 0.7 + d.phase);
+        const twinkle = 0.72 + 0.28 * Math.sin(t * 1.1 + d.phase);
         let a = d.alpha * twinkle;
         let r = d.r;
 
@@ -188,8 +188,8 @@ export default function DotGrid() {
         );
         if (dist < GLOW_RADIUS) {
           const boost = 1 - dist / GLOW_RADIUS;
-          a = Math.min(a + boost * 0.22, 0.45);
-          r = d.r + boost * 1.5;
+          a = Math.min(a + boost * 0.38, 0.65);
+          r = d.r + boost * 2.2;
         }
 
         if (a < 0.015) continue;
