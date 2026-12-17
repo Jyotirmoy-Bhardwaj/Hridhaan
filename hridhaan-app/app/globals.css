@@ -624,10 +624,10 @@ footer .foot-legal .set{display:flex;gap:22px;flex-wrap:wrap} footer .foot-legal
 /* Norway band */
 .norway-band{position:relative;overflow:hidden;padding:var(--s8) 0}
 .norway-band .band-bg{position:absolute;inset:0;background-image:url('/assets/norway-fjord.jpg');background-size:cover;background-position:center 60%}
-.norway-band .band-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,15,26,.82) 0%,rgba(10,15,26,.58) 45%,rgba(10,15,26,.15) 100%)}
+.norway-band .band-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.78) 45%,rgba(255,255,255,.12) 100%)}
 .norway-band .wrap{position:relative;z-index:1}
-.norway-band h2{color:#fff}
-.norway-band p{color:rgba(255,255,255,.85);max-width:52ch}
+.norway-band h2{color:#0e1420}
+.norway-band p{color:rgba(14,20,32,.82);max-width:52ch}
 
 @media(max-width:768px){
   .collab-grid{grid-template-columns:1fr}

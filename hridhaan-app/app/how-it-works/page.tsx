@@ -2,7 +2,6 @@
 
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import CTA from "@/components/CTA";
-import NorwayBand from "@/components/NorwayBand";
 
 const manualSteps = [
   { icon: "\u{1F4C4}", label: "Document arrives" },
@@ -74,9 +73,6 @@ export default function HowItWorks() {
           </ScrollReveal>
         </div>
       </header>
-
-      {/* Based in Norway */}
-      <NorwayBand />
 
       {/* ── Side-by-side comparison ─────────────────────────────── */}
       <section className="plain">

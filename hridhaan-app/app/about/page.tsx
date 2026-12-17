@@ -31,6 +31,9 @@ export default function About() {
         </div>
       </header>
 
+      {/* Based in Norway */}
+      <NorwayBand />
+
       {/* Founders */}
       <section className="plain">
         <div className="wrap">
@@ -87,9 +90,6 @@ export default function About() {
           </ScrollReveal>
         </div>
       </section>
-
-      {/* Based in Norway */}
-      <NorwayBand />
 
       {/* Work with us */}
       <section style={{ background: "var(--dark-2)" }}>
